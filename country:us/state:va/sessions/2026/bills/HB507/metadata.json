@@ -1,0 +1,538 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB507",
+  "title": "Data centers; permit requirements, emission limits for certain engine-generator sets.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Data center carbon dioxide-emitting backup generators; air  monitoring. Limits the allowable use by a data  center of certain carbon dioxide-emitting backup  generators to only in an emergency, requires a data  center to utilize energy storage as its primary backup power source for a  minimum of two hours in an emergency, and only allows the use of carbon dioxide-emitting backup generators during grid  emergencies after such energy storage resource has been depleted. The bill  requires the Department of Environmental Quality to (i) notify all property owners living within  one-quarter mile of a data center operating backup generators  continuously for more than four hours; (ii) require data center operators to  utilize monitoring devices to maintain records of emissions, pollutants, and  fuel data and operating parameters as necessary to demonstrate compliance with  applicable permits and report the results of such monitoring to the Department  on a monthly basis; (iii) establish and maintain an air quality monitoring site  or sites within one-quarter mile of any cluster of  such backup generators, as defined in the bill, in any jurisdiction with 100 or  more such useable backup generators; and (iv) in  collaboration with the Department of Health, monitor and assess the cumulative  impacts of data center backup generators on human  health in jurisdictions where there are at least 100 data center backup  generators. Finally, the bill provides that when a permit application is made for a new or modified emissions source that is expected to emit any hazardous air pollutants or  toxic air contaminants and the release point for such pollutants or  contaminants is located within 3,000 feet of an infant or early childhood  daycare, preschool, elementary school, or secondary school, the Department  shall notify such schools of such application and make such notice available to  the general public."
+    },
+    {
+      "note": "SUMMARY AS PASSED HOUSE",
+      "abstract": "Permit requirements for data centers; emission limits for certain engine-generator sets. Prohibits the Department of Environmental Quality from issuing an air permit for any application submitted for a data center on or after July 1, 2026, unless the emission limit for each engine-generator, defined in the bill, established by such permit is equal to or less than the emissions achieved by a Tier 4 equivalent engine-generator."
+    },
+    {
+      "note": "SUMMARY AS PASSED",
+      "abstract": "Permit requirements for data centers; emission limits for certain engine-generator sets. Prohibits the Department of Environmental Quality from issuing an air permit for any application submitted for a data center on or after July 1, 2026, unless the emission limit for each engine-generator, defined in the bill, established by such permit is equal to or less than the emissions achieved by a Tier 4 equivalent engine-generator."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-hb507"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26104969D",
+      "date": "2026-01-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Agriculture, Chesapeake and Natural Resources",
+      "date": "2026-01-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Placed on Agriculture, Chesapeake and Natural Resources Agenda",
+      "date": "2026-02-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Assigned HACNR sub: Natural Resources",
+      "date": "2026-02-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB507)",
+      "date": "2026-02-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Placed on Agriculture, Chesapeake and Natural Resources Agenda",
+      "date": "2026-02-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "House subcommittee offered",
+      "date": "2026-02-11",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends reporting with substitute (7-Y 3-N)",
+      "date": "2026-02-11",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Reported from Agriculture, Chesapeake and Natural Resources with substitute (16-Y 6-N)",
+      "date": "2026-02-11",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Committee substitute printed 26107698D-H1",
+      "date": "2026-02-11",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Read first time",
+      "date": "2026-02-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB507)",
+      "date": "2026-02-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Read second time",
+      "date": "2026-02-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "committee substitute agreed to",
+      "date": "2026-02-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Engrossed by House - committee substitute",
+      "date": "2026-02-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Read third time and passed House (61-Y 34-N 0-A)",
+      "date": "2026-02-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Constitutional reading dispensed (on 1st reading)",
+      "date": "2026-02-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Agriculture, Conservation and Natural Resources",
+      "date": "2026-02-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Reported from Agriculture, Conservation and Natural Resources (10-Y 5-N)",
+      "date": "2026-03-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Rules suspended",
+      "date": "2026-03-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Constitutional reading dispensed  Block Vote (on 2nd reading) (39-Y 0-N 0-A)",
+      "date": "2026-03-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Passed by for the day  Block Vote (Voice Vote)",
+      "date": "2026-03-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Passed by for the day Block Vote (Voice Vote)",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Passed by for the day",
+      "date": "2026-03-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Read third time",
+      "date": "2026-03-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Passed Senate (25-Y 15-N 0-A)",
+      "date": "2026-03-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Enrolled",
+      "date": "2026-03-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "enrolled"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Bill text as passed House and Senate (HB507ER)",
+      "date": "2026-03-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Signed by President",
+      "date": "2026-03-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Signed by Speaker",
+      "date": "2026-03-31",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Enrolled Bill communicated to Governor on March 31, 2026",
+      "date": "2026-03-31",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "enrolled",
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Governor's Action Deadline 11:59 p.m., April 13, 2026",
+      "date": "2026-03-31",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB507)",
+      "date": "2026-04-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Approved by Governor-Chapter 397 (effective 7/1/2026)",
+      "date": "2026-04-08",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Acts of Assembly Chapter text (CHAP0397)",
+      "date": "2026-04-08",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "McAuliff",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"McAuliff\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26104969D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB507/text/HB507",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-12",
+      "classification": ""
+    },
+    {
+      "note": "Committee substitute printed 26107698D-H1",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB507/text/HB507H1",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-02-11",
+      "classification": ""
+    },
+    {
+      "note": "HB507ER",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB507/text/HB507ER",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-03-30",
+      "classification": ""
+    },
+    {
+      "note": "CHAP0397",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB507/text/CHAP0397",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-04-08",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB507F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1134498.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Fiscal Impact Statement: HB507ERF122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1215059.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Fiscal Impact Statement: HB507H1F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1150638.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/HB507",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:21Z"
+  }
+}

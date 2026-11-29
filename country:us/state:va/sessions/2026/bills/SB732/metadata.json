@@ -1,0 +1,124 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB732",
+  "title": "Income tax, state; nonpublic and public school tax credits.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Income tax; nonpublic and public school tax credits. Creates a refundable nonpublic school and a refundable public  school tax credit for taxable years 2026 through 2030 for (i) up to $5,000 in  qualifying expenses, defined in the bill, incurred by the parent or legal  guardian of an eligible student domiciled within Planning District 15 and  enrolled in home education or attending a private school or (ii) up to $1,500  in qualifying expenses incurred by the parent or legal guardian of an eligible  student domiciled within Planning District 15 and enrolled in a public school. However, the bill  limits such amounts that may be used for qualifying expenses incurred for  computer expenses, internet access expenses, or transportation-related purposes  to $2,000 and $600 for such taxpayers, respectively.  If the taxpayer's family Virginia adjusted  gross income does not exceed 300 percent of federal poverty guidelines, the taxpayer may claim an additional $2,500  refundable tax credit and may use up to an additional $1,000 for qualifying  expenses incurred for computer expenses, internet access expenses, or  transportation-related purposes. The bill allows the taxpayer one credit for one eligible student per year and  requires the taxpayer to submit purchase receipts to verify qualifying expenses for each credit.   The aggregate amount of credits allowable  for each credit is limited to $25 million per taxable year. In the event that  the aggregate amount of credits claimed in a single taxable year is greater  than 90 percent of such  amount, such aggregate credit cap amount shall be increased in the immediately  succeeding taxable year by 10 percent."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb732"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 26104993D",
+      "date": "2026-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:26Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Finance and Appropriations",
+      "date": "2026-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:26Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact statement From TAX (1/27/2026 2:05 pm)",
+      "date": "2026-01-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:26Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in Finance and Appropriations (10-Y 4-N)",
+      "date": "2026-01-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:26Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Sturtevant",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Sturtevant\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 26104993D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB732/text/SB732",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-16",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB732F161",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1098255.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB732",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:26Z"
+  }
+}

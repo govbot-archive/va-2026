@@ -1,0 +1,169 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB10",
+  "title": "Real property tax; classification of land and improvements.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Real property tax; classification of land and improvements.  Reclassifies improvements to real property as a separate class of real property  and authorizes any locality to impose a real property tax on improvements to  real property at a tax rate that is different than the rate applied to the land  on which such improvements are located. Such rate may exceed, equal, or be less  than the tax imposed upon the land on which the improvements are located.   Under current law, such classification is allowed only for the  Cities of Fairfax, Poquoson, Richmond, and Roanoke. For the Cities of Fairfax,  Richmond, and Roanoke, the rate applied shall not exceed the rate applied to  land under current law. The City of Poquoson is currently the only locality  authorized to impose a rate in excess of the rate applied to land. The bill  applies only to taxable years beginning on and after July 1, 2026."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-hb10"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26101669D",
+      "date": "2025-12-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Finance",
+      "date": "2025-12-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Assigned HFIN sub: Subcommittee #2",
+      "date": "2026-01-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact statement From TAX (1/17/2026 11:50 am)",
+      "date": "2026-01-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Placed on Finance Agenda",
+      "date": "2026-01-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact statement From TAX (1/19/2026 7:56 pm)",
+      "date": "2026-01-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends laying on the table (10-Y 0-N)",
+      "date": "2026-01-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Left in Finance",
+      "date": "2026-02-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "McNamara",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"McNamara\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26101669D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB10/text/HB10",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-12-19",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB10F161",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1089577.PDF",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://lis.blob.core.windows.net/files/1091286.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/HB10",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:21Z"
+  }
+}

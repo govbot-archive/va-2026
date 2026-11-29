@@ -1,0 +1,148 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB510",
+  "title": "Virginia Clean Energy Research and Support Center; established, report.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Clean Energy Research and Support Center; established. Establishes the Virginia Clean Energy Research and Support Center (the Center) as an interdisciplinary study, research, and informational resource for individuals and businesses in the Commonwealth. The Center is governed by a board of directors that includes representatives from several colleges and universities in the Commonwealth, the Department of Energy, the Department of Environmental Quality, and the Commission on Electric Utility Regulation. The board is directed to establish an advisory council to provide expertise and guidance related to the functions and duties of the Center. Functions and duties of the Center include providing technical assistance in matters related to energy technologies, siting, permitting, project design, interconnection, electric infrastructure, electric utilities, ratepayer proceedings, and environmental impacts of energy projects. Under the bill, the Center shall conduct an annual evaluation and collaborate with state agencies and institutions of higher education to provide technical assistance, research, or support in matters related to siting and permitting, programs to improve electric grid reliability, energy programs established at a participating institution of higher education, and administration and implementation of the Virginia Energy Plan. The bill also requires the Center to submit an annual report to the Commission on Electric Utility Regulation summarizing its research activities and any funding received by the Center by November 1 of each year.This bill is a recommendation of the Commission on Electric Utility Regulation."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb510"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26104608D",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Rules",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Reported from Rules and rereferred to Finance and Appropriations (11-Y 3-N 1-A)",
+      "date": "2026-02-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Rereferred to Finance and Appropriations",
+      "date": "2026-02-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB510)",
+      "date": "2026-02-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Continued to next session in Finance and Appropriations (10-Y 4-N 1-A)",
+      "date": "2026-02-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "VanValkenburg",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"VanValkenburg\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26104608D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB510/text/SB510",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-13",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB510F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1136120.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB510",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:24Z"
+  }
+}

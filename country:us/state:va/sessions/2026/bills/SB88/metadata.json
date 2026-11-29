@@ -1,0 +1,540 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB88",
+  "title": "Reapportionment; reallocation of populations, population data, civil commitment facilities.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Reapportionment; reallocation of  populations; civil commitment facilities. Requires persons  civilly committed to a residential behavioral health facility administered by  the Department of Behavioral Health and Developmental Services to be  counted and reallocated for redistricting and reapportionment purposes."
+    },
+    {
+      "note": "SUMMARY AS PASSED",
+      "abstract": "Reapportionment; reallocation of populations; civil commitment facilities. Requires persons civilly committed to a residential behavioral health facility administered by the Department of Behavioral Health and Developmental Services to be counted and reallocated for redistricting and reapportionment purposes. This bill is identical to HB 59."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb88"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26102070D",
+      "date": "2025-12-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Privileges and Elections",
+      "date": "2025-12-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB88)",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Reported from Privileges and Elections (14-Y 0-N)",
+      "date": "2026-01-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Rules suspended",
+      "date": "2026-01-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Constitutional reading dispensed (on 1st reading) (40-Y 0-N 0-A)",
+      "date": "2026-01-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Passed by for the day (Voice Vote)",
+      "date": "2026-01-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Passed by for the day",
+      "date": "2026-01-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Read second time",
+      "date": "2026-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Engrossed by Senate (Voice Vote)",
+      "date": "2026-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Read third time and passed Senate (40-Y 0-N 0-A)",
+      "date": "2026-02-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Placed on Calendar",
+      "date": "2026-02-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Read first time",
+      "date": "2026-02-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Privileges and Elections",
+      "date": "2026-02-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Placed on Privileges and Elections Agenda",
+      "date": "2026-02-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Reported from Privileges and Elections (21-Y 0-N)",
+      "date": "2026-02-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Read second time",
+      "date": "2026-02-24",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Floor substitute printed 26108518D-H1 (Price)",
+      "date": "2026-02-25",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Floor Offered",
+      "date": "2026-02-25",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Moved from Uncontested Calendar to Regular Calendar",
+      "date": "2026-02-25",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Passed by for the day",
+      "date": "2026-02-25",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB88)",
+      "date": "2026-02-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Read third time",
+      "date": "2026-02-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Delegate Price Floor substitute agreed to",
+      "date": "2026-02-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Engrossed by House - floor substitute",
+      "date": "2026-02-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Passed House with substitute (94-Y 0-N 0-A)",
+      "date": "2026-02-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "House substitute agreed to by Senate (40-Y 0-N 0-A)",
+      "date": "2026-03-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Enrolled",
+      "date": "2026-03-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "enrolled"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Bill text as passed Senate and House (SB88ER)",
+      "date": "2026-03-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB88)",
+      "date": "2026-03-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Signed by Speaker",
+      "date": "2026-03-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Signed by President",
+      "date": "2026-03-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Enrolled Bill communicated to Governor on March 10, 2026",
+      "date": "2026-03-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "enrolled",
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Governor's Action Deadline 11:59 p.m., April 13, 2026",
+      "date": "2026-03-10",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Approved by Governor-Chapter 552 (effective 7/1/2026)",
+      "date": "2026-04-13",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Acts of Assembly Chapter text (CHAP0552)",
+      "date": "2026-04-13",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Mulchi",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mulchi\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26102070D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB88/text/SB88",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-12-30",
+      "classification": ""
+    },
+    {
+      "note": "Floor substitute printed 26108518D-H1 (Price)",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB88/text/SB88H1",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-02-25",
+      "classification": ""
+    },
+    {
+      "note": "SB88ER",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB88/text/SB88ER",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-03-05",
+      "classification": ""
+    },
+    {
+      "note": "CHAP0552",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB88/text/CHAP0552",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-04-13",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB88F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1085091.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Fiscal Impact Statement: SB88ERF122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1196280.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Fiscal Impact Statement: SB88H1F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1184067.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB88",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:25Z"
+  }
+}

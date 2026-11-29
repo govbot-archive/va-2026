@@ -1,0 +1,125 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB715",
+  "title": "Land records; certain financing statements, recording and indexing fees.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Land records; certain financing statements; recording and  indexing fees. Sets forth the fees that a clerk of the circuit court shall  charge for recording and indexing a multipurpose deed of trust or mortgage, described  in the bill as a deed of trust or mortgage, whether or not commercial, that  serves multiple purposes and contains two or more components that may serve as  independent legal instruments for independent legal purposes. The bill provides  that no clerk of a circuit court shall assess separate recording and indexing  fees for such multipurpose deed of trust or mortgage  unless the person presenting such document or instruments requests that such  document or instruments be recorded and indexed in more than a single instance.  The bill also provides that no recordation tax shall be required of a quitclaim  deed or deed to correct a fraudulently recorded deed, including a deed of  trust, between a grantor and grantee when no consideration has passed between the  parties."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb715"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 26101348D",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Referred to Committee for Courts of Justice",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Reported from Courts of Justice and rereferred to Finance and Appropriations (14-Y 0-N 1-A)",
+      "date": "2026-02-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Rereferred to Finance and Appropriations",
+      "date": "2026-02-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Continued to next session in Finance and Appropriations (15-Y 0-N)",
+      "date": "2026-02-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Deeds",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Deeds\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 26101348D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB715/text/SB715",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-14",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB715",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:22Z"
+  }
+}

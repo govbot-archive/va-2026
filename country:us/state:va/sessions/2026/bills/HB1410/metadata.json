@@ -1,0 +1,110 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB1410",
+  "title": "Certain student assessment requirements; exception for certain students with disabilities.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Certain student assessment requirements; exception for  certain students with disabilities. Excludes any students in grades seven  through 12 who are children with disabilities and  who participate in an alternative method of Standards of Learning assessment  administration or who participate in an alternate assessment through the  Virginia Alternate Assessment Program from the requirement that such students  take Standards of Learning assessments or permissive local alternative  assessments no earlier than two weeks prior to the last day of the school year  and that each such student's score on any such assessment accounts for at least  10 percent of the student's final grade in the relevant course."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-hb1410"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 26105599D",
+      "date": "2026-01-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education",
+      "date": "2026-01-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Placed on Education Agenda",
+      "date": "2026-02-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Continued to next session in Education (Voice Vote)",
+      "date": "2026-02-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Tony O. Wilt",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tony O. Wilt\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 26105599D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB1410/text/HB1410",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-22",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/HB1410",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:25Z"
+  }
+}

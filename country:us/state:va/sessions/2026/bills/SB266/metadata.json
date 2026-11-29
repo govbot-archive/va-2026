@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB266",
+  "title": "Companion Animal Surgical Sterilization Program and Fund; established and created, report.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Companion Animal Surgical Sterilization Program and Fund.  Directs the Department of Agriculture and Consumer Services to establish the  Companion Animal Surgical Sterilization Program and Fund to reimburse  participating veterinarians for the surgical sterilizations they perform on  eligible cats or dogs beginning July 1, 2027. The bill provides that a  surcharge of $50 per ton of pet food distributed in the Commonwealth be  deposited in the Fund and that such pet food be  exempted from the existing litter tax. An animal will be eligible for sterilization  under the Program beginning July 1, 2027, if it is a feral or free-roaming cat, is owned by a low-income individual, or is in the possession of  a releasing agency such as an animal shelter."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb266"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26104328D",
+      "date": "2026-01-12",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Agriculture, Conservation and Natural Resources",
+      "date": "2026-01-12",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Assigned HACNR sub: Companion Animals",
+      "date": "2026-01-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Senate subcommittee offered",
+      "date": "2026-01-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Continued to next session in Agriculture, Conservation and Natural Resources (13-Y 1-N)",
+      "date": "2026-02-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Stanley",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Stanley\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26104328D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB266/text/SB266",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-12",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB266",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:22Z"
+  }
+}

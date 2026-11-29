@@ -1,0 +1,125 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB557",
+  "title": "Commonwealth Strategic Cryptocurrency Reserve Fund; established, report.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Commonwealth Strategic Cryptocurrency Reserve Fund established; report. Establishes the Commonwealth  Strategic Cryptocurrency Reserve Fund (the Reserve Fund)  in the Department of the Treasury for the purpose of  investing in bitcoin or other cryptocurrency. The bill also establishes the  Commonwealth Strategic Cryptocurrency Reserve Fund Advisory Committee for the  purpose of advising the State Treasurer regarding the administration and  management of the Reserve Fund. Finally, the bill specifies  that the State Treasurer shall submit to the General Assembly a biennial report  on the content, administration, and management of the Reserve Fund."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb557"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26100797D",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:20Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on General Laws and Technology",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:20Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB557)",
+      "date": "2026-01-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:20Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in General Laws and Technology (13-Y 2-N)",
+      "date": "2026-02-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:20Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Reeves",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Reeves\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26100797D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB557/text/SB557",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-14",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB557F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1093180.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB557",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:20Z"
+  }
+}

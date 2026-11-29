@@ -1,0 +1,651 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB111",
+  "title": "Voter registration; cancellation of registration, sources of data.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Voter registration; cancellation of registration; sources  of data. Requires that, except for a written request from the voter to have  his registration cancelled, the general registrar may not cancel the  registration of any voter based on data or reports provided to him by any  source other than the Department of Elections or a state agency approved to  provide such data or reports by the State Board of Elections. The bill also  reinstates a provision prohibiting the general registrar from cancelling the registration of (i)  certain members of the uniformed service of the United States who are on active duty; (ii) certain  persons who reside temporarily outside of the United  States; or (iii) any spouse or dependent residing with such persons."
+    },
+    {
+      "note": "SUMMARY AS PASSED HOUSE",
+      "abstract": "Voter registration; cancellation of registration, sources of data. Requires that, except on the basis of (i) a written request from the voter to have his registration cancelled or (ii) a certified or authenticated copy of a death certificate purporting to be issued by a governmental official or agency, the general registrar may not cancel the registration of any voter based on data or reports provided to him by any source other than the Department of Elections or a state agency approved to provide such data or reports by the State Board of Elections. The bill also reinstates a provision prohibiting the general registrar from cancelling the registration of (a) certain members of the uniformed service of the United States who are on active duty, (b) certain persons who reside temporarily outside of the United States, or (c) any spouse or dependent residing with such persons."
+    },
+    {
+      "note": "SUMMARY AS PASSED",
+      "abstract": "Voter registration; cancellation of registration, sources of data. Requires that, except on the basis of (i) a written request from the voter to have his registration cancelled or (ii) a certified or authenticated copy of a death certificate purporting to be issued by a governmental official or agency, the general registrar may not cancel the registration of any voter based on data or reports provided to him by any source other than the Department of Elections or a state agency approved to provide such data or reports by the State Board of Elections. The bill also reinstates a provision prohibiting the general registrar from cancelling the registration of (a) certain members of the uniformed service of the United States who are on active duty, (b) certain persons who reside temporarily outside of the United States, or (c) any spouse or dependent residing with such persons."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-hb111"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26102087D",
+      "date": "2026-01-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Privileges and Elections",
+      "date": "2026-01-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB111)",
+      "date": "2026-01-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Assigned HPE sub: Election Administration",
+      "date": "2026-02-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Placed on Privileges and Elections Agenda",
+      "date": "2026-02-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "House subcommittee offered",
+      "date": "2026-02-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends reporting with substitute (7-Y 1-N)",
+      "date": "2026-02-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Placed on Privileges and Elections Agenda",
+      "date": "2026-02-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "House committee offered",
+      "date": "2026-02-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Reported from Privileges and Elections with substitute (14-Y 7-N)",
+      "date": "2026-02-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Committee substitute printed 26107373D-H1",
+      "date": "2026-02-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Read first time",
+      "date": "2026-02-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Read second time",
+      "date": "2026-02-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "committee substitute agreed to",
+      "date": "2026-02-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Engrossed by House - committee substitute",
+      "date": "2026-02-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Read third time and passed House (61-Y 35-N 0-A)",
+      "date": "2026-02-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB111)",
+      "date": "2026-02-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Constitutional reading dispensed (on 1st reading)",
+      "date": "2026-02-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Privileges and Elections",
+      "date": "2026-02-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Reported from Privileges and Elections (8-Y 7-N)",
+      "date": "2026-02-24",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Rules suspended",
+      "date": "2026-02-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Constitutional reading dispensed  Block Vote (on 2nd reading) (40-Y 0-N 0-A)",
+      "date": "2026-02-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Passed by for the day  Block Vote (Voice Vote)",
+      "date": "2026-02-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Read third time",
+      "date": "2026-02-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Passed by for the day",
+      "date": "2026-02-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Passed Senate (21-Y 19-N 0-A)",
+      "date": "2026-03-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Enrolled",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "enrolled"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Bill text as passed House and Senate (HB111ER)",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB111)",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Signed by Speaker",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Signed by President",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Enrolled",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "enrolled"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Enrolled",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "enrolled"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Enrolled",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "enrolled"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Enrolled",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "enrolled"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Enrolled",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "enrolled"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Enrolled Bill communicated to Governor on March 10, 2026",
+      "date": "2026-03-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "enrolled",
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Governor's Action Deadline 11:59 p.m., April 13, 2026",
+      "date": "2026-03-10",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Governor's recommendation received by House",
+      "date": "2026-04-13",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-veto-line-item"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Governor's Recommendation",
+      "date": "2026-04-13",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Passed by for the day",
+      "date": "2026-04-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Passed by for the day",
+      "date": "2026-04-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Communicated to Governor",
+      "date": "2026-04-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Governor's Action Deadline 11:59 p.m., May 23, 2026",
+      "date": "2026-04-23",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Vetoed by Governor",
+      "date": "2026-05-19",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-veto"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Governor's Veto Received by House",
+      "date": "2026-05-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Laufer",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Laufer\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26102087D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB111/text/HB111",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-02",
+      "classification": ""
+    },
+    {
+      "note": "Committee substitute printed 26107373D-H1",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB111/text/HB111H1",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-02-13",
+      "classification": ""
+    },
+    {
+      "note": "HB111ER",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB111/text/HB111ER",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-03-06",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB111F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1091374.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Fiscal Impact Statement: HB111ERF122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1198295.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Fiscal Impact Statement: HB111H1F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1168605.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/HB111",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:21Z"
+  }
+}

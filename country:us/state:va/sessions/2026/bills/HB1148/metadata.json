@@ -1,0 +1,133 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB1148",
+  "title": "Middle Peninsula Chesapeake Bay Pub. Access Authority; public purpose, submerged aquatic vegetation.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Middle Peninsula Chesapeake Bay Public Access Authority;  public purpose; submerged aquatic vegetation. Allows the Middle Peninsula  Chesapeake Bay Public Access Authority to receive and expend public funds and private  donations in order to restore or create submerged aquatic vegetation within the  region for which the authority exists subject to certain limitations. The bill  also allows the Authority to sell or convey tidal mitigation or submerged  aquatic vegetation credits resulting from restoration or creation projects to  political subdivisions within the Authority and with the concurrence of the Marine  Resources Commission to nonparticipating political subdivisions. Currently, the  Authority is only allowed to receive public and private funds for tidal wetland  restoration and creation projects and is prohibited from selling or conveying  tidal mitigation credits to any participating political subdivision."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-hb1148"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26103702D",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Counties, Cities and Towns",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Assigned HCCT sub: Subcommittee #3",
+      "date": "2026-01-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Placed on Counties, Cities and Towns Agenda",
+      "date": "2026-01-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends striking from the docket (6-Y 0-N 1-A)",
+      "date": "2026-01-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Left in Committee Counties, Cities and Towns",
+      "date": "2026-02-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "M. Keith Hodges",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"M. Keith Hodges\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26103702D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB1148/text/HB1148",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-14",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/HB1148",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:21Z"
+  }
+}

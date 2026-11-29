@@ -1,0 +1,124 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB774",
+  "title": "Financial institutions; processing fee on taxes prohibited, civil penalty.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Financial institutions; processing fee on taxes prohibited;  civil penalty. Prohibits any payment card  network from imposing or receiving any processing fee on the portion of any  transaction comprising sales and use tax on any electronic payment transaction, defined in the bill as any  transaction in which a person uses a debit card, credit card, or other payment  code or device issued or approved through a payment card network to debit a  deposit account or use a line of credit, whether authorization is based on a  signature, personal identification number, or other means.  The bill imposes a civil penalty of $1,000 per violation and requires any such  fees to be refunded to the merchant. Such penalties are to be collected by the State  Corporation Commission and deposited into the state treasury. The bill has a  delayed effective date of July 1, 2028."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb774"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 26105381D",
+      "date": "2026-01-22",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Commerce and Labor",
+      "date": "2026-01-22",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from State Corporation Commission (SB774)",
+      "date": "2026-02-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in Commerce and Labor with letter (13-Y 0-N)",
+      "date": "2026-02-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Mulchi",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mulchi\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 26105381D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB774/text/SB774",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-22",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB774F171",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1105901.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB774",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:22Z"
+  }
+}

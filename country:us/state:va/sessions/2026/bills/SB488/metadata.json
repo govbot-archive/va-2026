@@ -1,0 +1,168 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB488",
+  "title": "Localities; statewide housing targets.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Statewide housing targets for localities. Requires  localities to increase their total housing stock by at least 7.5 percent over  the five-year period beginning January 1, 2028. The bill provides that in order  to meet such 7.5 percent growth target, a locality  shall develop a housing growth plan that best meets the needs of the locality  while meeting the growth target rates. The bill provides that such plan may  include any strategy deemed appropriate by the locality; however, for purposes  of demonstrating a good faith effort to meet growth targets, a locality shall  include modeling that demonstrates that the plan will result in the permitting  of the required number of units and either (i) a zoning ordinance that includes  provisions allowing for the by-right development and construction of  multifamily residential uses on at least 75 percent of all land contained in  commercial or business zoning district classifications, including any land  contained in commercial or business zoning district classifications that allow  for the by-right development and construction of single-family residential uses  or (ii) at least three of the housing growth strategies  enumerated in the bill. The bill further provides that after January 1,  2033, an applicant that seeks local government approval for a residential  development site plan or rezoning that will have the  effect of increasing the supply of housing in a locality and has that  application rejected may, in addition to other remedies, appeal such decision  to the board of zoning appeals."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb488"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26103463D",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:26Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on General Laws and Technology",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:26Z"
+      }
+    },
+    {
+      "description": "Rereferred from General Laws and Technology to Local Government (14-Y 0-N)",
+      "date": "2026-01-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:26Z"
+      }
+    },
+    {
+      "description": "Rereferred to Local Government",
+      "date": "2026-01-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:26Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact statement From CLG (1/21/2026 4:02 pm)",
+      "date": "2026-01-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:26Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB488)",
+      "date": "2026-01-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:26Z"
+      }
+    },
+    {
+      "description": "Stricken at request of Patron in Local Government (11-Y 0-N)",
+      "date": "2026-02-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:26Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "VanValkenburg",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"VanValkenburg\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26103463D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB488/text/SB488",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-13",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB488F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1096437.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Fiscal Impact Statement: SB488F195",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1093103.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB488",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:26Z"
+  }
+}

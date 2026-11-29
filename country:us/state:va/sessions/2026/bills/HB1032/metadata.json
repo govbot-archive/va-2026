@@ -1,0 +1,143 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB1032",
+  "title": "Rest areas and welcome centers; Department of Transportation to provide adult changing stations.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Department of Transportation; rest areas and welcome  centers; adult changing stations. Requires the Department of Transportation  to provide at least one adult changing station at all rest areas on interstate highways  and welcome centers operated by the Virginia Tourism Authority in the  Commonwealth, with such changing station being either (i) in a single-stall  family restroom or (ii) one adult changing station in both the men's and  women's restrooms, and provides that such requirement may be satisfied by  retrofitting or renovating existing restroom facilities or family restrooms.  The bill provides that the Department of Transportation is not required to  complete the installation, retrofitting, or provision of such an adult changing  station at existing rest areas and welcome centers prior to such a time at  which other renovations to such a rest area or welcome center are conducted."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-hb1032"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26104784D",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Transportation",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Assigned HTRAN sub: Transportation Infrastructure and Funding",
+      "date": "2026-01-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Placed on Transportation Agenda",
+      "date": "2026-01-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "House subcommittee offered",
+      "date": "2026-02-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends laying on the table (5-Y 4-N 1-A)",
+      "date": "2026-02-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Left in Committee Transportation",
+      "date": "2026-02-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Tony O. Wilt",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tony O. Wilt\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26104784D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB1032/text/HB1032",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-14",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/HB1032",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:23Z"
+  }
+}

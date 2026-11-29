@@ -1,0 +1,165 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB869",
+  "title": "Virginia Public Procurement Act; purchase programs for local farm or food products.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Public Procurement Act; purchase programs for  local farm or food products. Directs all state agencies to implement a  purchase program for local farm or food products, defined in the bill, in order  to reach a goal by 2035 of 20 percent of all the food and food products  purchased by state agencies being local farm or food products. The bill also  provides that for any public body partially or wholly funded by the  Commonwealth, in which the total contract cost for food or food products is in  excess of $25,000 per year, such public body shall implement a purchase program  for local farm or food products in order to reach a goal by 2035 of 10 percent  of all the food and food products purchased by such public bodies being local  farm or food products. In order to meet such goals, state agencies and public  bodies are authorized to give a preference to an otherwise qualified bidder who  will fulfill the contract through the use of local farm or food products over  the lowest responsible bidder so long as the cost included in the bid for the  local farm or food products is not more than 10 percent greater than the cost  included in the other bids."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-hb869"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26103814D",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on General Laws",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Assigned HGL sub: Procurement/Open Government",
+      "date": "2026-01-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB869)",
+      "date": "2026-01-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Placed on General Laws Agenda",
+      "date": "2026-02-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends continuing to  (Voice Vote)",
+      "date": "2026-02-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Placed on General Laws Agenda",
+      "date": "2026-02-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Continued to next session in General Laws (Voice Vote)",
+      "date": "2026-02-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Cousins",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Cousins\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26103814D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB869/text/HB869",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-13",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB869F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1099232.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/HB869",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:24Z"
+  }
+}

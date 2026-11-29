@@ -1,0 +1,163 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB1054",
+  "title": "Virginia Fire Personnel and Equipment Grant Program; established, report.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Fire Personnel and Equipment Grant Program established; report. Establishes the Virginia Fire Personnel and Equipment Grant Program (the Program) for the purpose of awarding grants to localities to hire additional firefighters and to improve their firefighting and emergency medical services. The bill specifies that the Department of Fire Programs (the Department) shall administer the Program and two types of grants shall be made from the Program. The first shall provide grants to localities to increase the number of firefighters. Such grants shall be made for up to three years and shall be used by localities for programs to (i) hire new, additional full-time firefighters; (ii) convert part-time or volunteer firefighters to full-time firefighters; or (iii) recruit and retain volunteer firefighters. The second shall award grants to localities for improving firefighting and emergency medical services, including by acquiring firefighting and emergency medical services vehicles and equipment and modifying facilities. For both grants, the bill provides that funds shall not be used to supplant any funds currently provided by the Commonwealth or by the locality and shall be used to increase the total amount of funds available for the provision of firefighting or emergency medical services.The bill requires the Department to submit a report annually, beginning November 1, 2027, to the Governor and the General Assembly containing a list of grants, the amount of each approved grant, information on the performance assessment system that the bill directs the Department to create, an evaluation of each grant based on such system, and any other criteria deemed relevant by the Department."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-hb1054"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26103877D",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Appropriations",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB1054)",
+      "date": "2026-01-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Assigned HAPP sub: Transportation & Public Safety",
+      "date": "2026-01-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Placed on Appropriations Agenda",
+      "date": "2026-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends laying on the table (7-Y 0-N)",
+      "date": "2026-01-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Left in Committee Appropriations",
+      "date": "2026-02-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Eric Phillips",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Eric Phillips\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mitchell Cornett",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mitchell Cornett\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26103877D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB1054/text/HB1054",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-14",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB1054F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1090514.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/HB1054",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:24Z"
+  }
+}

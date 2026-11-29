@@ -1,0 +1,183 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB1388",
+  "title": "Police chiefs; creates independent protections and procedures.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Police Chief Bill of Rights. Creates  independent protections and procedures for certain chiefs of police, defined in  the bill, by requiring a showing of just cause when a chief of police is  proposed for removal from office. The bill requires that a police chief be  given written notice of the specific grounds for his proposed removal and that  such police chief be afforded an opportunity to be  heard in his own defense, personally and with counsel, before an impartial  hearing panel."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-hb1388"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 26105475D",
+      "date": "2026-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Public Safety",
+      "date": "2026-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Assigned HMPPS sub: Subcommittee #2",
+      "date": "2026-02-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Placed on Public Safety Agenda",
+      "date": "2026-02-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "House subcommittee offered",
+      "date": "2026-02-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends continuing to  (Voice Vote)",
+      "date": "2026-02-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Placed on Public Safety Agenda",
+      "date": "2026-02-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Continued to next session in Public Safety (Voice Vote)",
+      "date": "2026-02-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Mike A. Cherry",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mike A. Cherry\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Katrina Callsen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Katrina Callsen\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 26105475D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB1388/text/HB1388",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-21",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Amendment: HB1388AHC1",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB1388/text/HB1388AHC1",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment: HB1388AHC2",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB1388/text/HB1388AHC2",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/HB1388",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:23Z"
+  }
+}

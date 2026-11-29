@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB567",
+  "title": "Virginia Family Grocery Basket; established, civil penalty.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Department of Agriculture and Consumer Services; Virginia  Family Grocery Basket; civil penalty. Directs the Department of Agriculture  and Consumer Services (the Department) to establish  and maintain on its website a standardized list of no more than 25 essential  grocery items known as the Virginia Family Grocery Basket that includes common  household staple food items including milk, bread, eggs, and various types of  proteins, grains, and produce. The bill requires a large grocery retail chain,  as defined in the bill, to submit to the Department average retail prices for  such Basket items on a monthly basis for each locality in which the large  grocery retail chain operates and to publish such information on its website  beginning on April 1, 2027. The bill directs the  Department to issue a written notice of noncompliance for violations of the  bill and to provide a 30 day period to rectify such violations, after which the  Department may assess a civil penalty not to exceed $1,000 for each day of  violation following such 30 day period."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb567"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26104889D",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Agriculture, Conservation and Natural Resources",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB567)",
+      "date": "2026-02-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Stricken at request of Patron in Agriculture, Conservation and Natural Resources (14-Y 0-N)",
+      "date": "2026-02-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Sturtevant",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Sturtevant\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26104889D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB567/text/SB567",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-14",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB567F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1108002.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB567",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:23Z"
+  }
+}

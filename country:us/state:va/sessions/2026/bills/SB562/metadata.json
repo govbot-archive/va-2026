@@ -1,0 +1,125 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB562",
+  "title": "Electric utilities; RPS requirements, Air Pollution Control Board regulations.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Electric utilities; RPS requirements;  Air Pollution Control Board; regulations. Delays for 20 years the timeline  by which Appalachian Power and Dominion Energy Virginia are required to produce  100 percent of their electric energy from 100 percent renewable resources.  Under the bill, the annual percentage requirements are paused after the 2023  compliance year and do not resume until 2044. The bill provides that  Appalachian Power and Dominion Energy Virginia are required to meet the 100  percent requirement by 2070 and 2065, respectively. Additionally, the bill  provides that the Air Pollution Control Board is required to adopt regulations  for the period of 2051 to 2070 to reduce carbon emissions from electric power  generating facilities. Under current law, the Board is required to adopt  regulations to reduce emissions for the period of 2031  through 2050."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb562"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26105285D",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Agriculture, Conservation and Natural Resources",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB562)",
+      "date": "2026-02-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in Agriculture, Conservation and Natural Resources (8-Y 6-N)",
+      "date": "2026-02-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Cifers",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Cifers\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26105285D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB562/text/SB562",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-14",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB562F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1114820.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB562",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:24Z"
+  }
+}

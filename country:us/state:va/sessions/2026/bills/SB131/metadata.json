@@ -1,0 +1,113 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB131",
+  "title": "Health, State Board of; permanent pump and haul of sewage, agritourism",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "State Board of Health; permanent pump  and haul of sewage; agritourism. Requires the State Board of Health to  amend regulations to exempt the pumping and hauling of sewage associated with  an agritourism activity from the prohibition on pumping and hauling sewage on a  permanent basis unless done under the auspices and supervision of a government  entity."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb131"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26102596D",
+      "date": "2026-01-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Health",
+      "date": "2026-01-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Assigned Education sub: Health",
+      "date": "2026-01-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Stricken at request of Patron in Education and Health (15-Y 0-N)",
+      "date": "2026-01-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Craig",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Craig\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26102596D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB131/text/SB131",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-06",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB131",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:25Z"
+  }
+}

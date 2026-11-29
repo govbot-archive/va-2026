@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB583",
+  "title": "Hampton Roads Interstate Highway Corridor Improvement Program and Fund, etc.; created.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Hampton Roads Interstate Highway Corridor Improvement  Program and Fund; Hampton Roads Highway Coastal Resilience Program and Fund;  Planning District 23. Creates (i) the Hampton Roads Interstate Highway  Corridor Improvement Program and Fund for the  purpose of planning, developing, financing, building, constructing, and  otherwise making infrastructure and safety improvements to and maintaining the  infrastructure of certain new or existing highway corridors, highways, bridges,  and tunnels in Planning District 23 (Hampton Roads) and (ii) the Hampton Roads  Highway Coastal Resilience Program and Fund for the  purpose of planning, developing, financing, building, constructing, and  maintaining infrastructure to address transportation infrastructure that is at  risk due to recurrent and coastal flooding in Planning District 23."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-hb583"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26103197D",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:20Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Appropriations",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:20Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB583)",
+      "date": "2026-01-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:20Z"
+      }
+    },
+    {
+      "description": "Left in Committee Appropriations",
+      "date": "2026-02-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:20Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Glass",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Glass\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26103197D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB583/text/HB583",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-13",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB583F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1096922.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/HB583",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:20Z"
+  }
+}

@@ -1,0 +1,864 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB1385",
+  "title": "Higher educational institutions, public; membership of governing boards.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Gubernatorial appointments; confirmation process; Virginia  Commission on Higher Education Board Appointments; legal counsel for public  institutions of higher education. Amends the membership of the Virginia Commission  on Higher Education Board Appointments to allow for the appointment of up to 15  nonlegislative citizen members; currently the Commission consists of six  nonlegislative citizen members. The bill also amends several provisions  relating to the employment, oversight, and management of the legal counsel for  each public institution of higher education. Finally, the bill clarifies that  the rejection of a gubernatorial appointment by the House or Senate Committee  on Privileges and Elections or a subcommittee thereof or other standing  committee made responsible by the rules of the applicable house for confirming  gubernatorial appointments shall be deemed a refusal to confirm by the General  Assembly for purposes of the constitutional prohibition on an appointee serving  after such refusal."
+    },
+    {
+      "note": "SUMMARY AS PASSED HOUSE",
+      "abstract": "Gubernatorial appointments; confirmation process; Virginia Commission on Higher Education Board Appointments; membership, duties, and committees of and legal counsel for governing boards of public institutions of higher education. Amends the membership of the Virginia Commission on Higher Education Board Appointments to allow for the appointment of up to 15 nonlegislative citizen members; currently the Commission consists of six nonlegislative citizen members. The bill clarifies that the rejection of a gubernatorial appointment by the House or Senate Committee on Privileges and Elections or a subcommittee thereof or other standing committee made responsible by the rules of the applicable house for confirming gubernatorial appointments shall be deemed a refusal to confirm by the General Assembly for purposes of the constitutional prohibition on an appointee serving after such refusal. The bill also establishes provisions relating to the appointment, confirmation, and oath of members of governing boards of public institutions of higher education and quorum requirements for and duties of such governing boards. Finally, the bill requires the Office of the Attorney General to examine the feasibility of requiring the governing board of each public institution of higher education in the Commonwealth to be responsible for all decisions relating to the employment of legal counsel for such institution. This bill incorporates HB 780, HB 939, and HB 1069."
+    },
+    {
+      "note": "SUMMARY AS PASSED",
+      "abstract": "Public institutions of higher education; governing boards; membership and duties; work groups. Revises the membership and duties of the governing board of each public institution of higher education by, among other things, increasing from four years to six years the terms of each member of the governing board and requiring the governing board of each public institution of higher education to adopt policies defining and implementing shared governance among the components of the institution's organizational structure. The bill also directs the State Council of Higher Education for Virginia to convene work groups for the purpose of developing model shared governance policies, in accordance with the provisions of the bill, and for the purpose of studying and making recommendations on (i) institutional structures and processes relating to legal counsel; (ii) the current selection and use of outside legal counsel by public institutions of higher education; (iii) a process by which (a) the governing board of any public institution of higher education, the Governor, or the General Assembly or a committee thereof with relevant oversight responsibility, upon determining that the legal counsel of a public institution of higher education is not acting in the best interests of the institution, including due to a conflict of interest, failure to defend the lawful authority of the public institution of higher education, or failure to comply with state law, may request the Attorney General to review the adequacy of such legal representation and (b) upon a determination by the Attorney General or the General Assembly or a committee thereof with relevant oversight responsibility that such institution is not receiving adequate legal representation, the governing board of any public institution of higher education may request additional representation or approve alternate counsel as necessary to protect the interests of the institution; and (iv) policies for requiring any individual member of a governing board of a public institution of higher education to recuse himself from or not participate in any vote or decision of the governing board on any matter in which he has a personal or pecuniary interest or any partisan or ideological interest that would compromise his ability to vote or act objectively and in accordance with the primary duties set forth in relevant law. This bill incorporates HB 780, HB 939, and HB 1069 and is identical to SB 494."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-hb1385"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 26105297D",
+      "date": "2026-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education",
+      "date": "2026-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Assigned HED sub: Higher Education",
+      "date": "2026-02-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB1385)",
+      "date": "2026-02-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Placed on Education Agenda",
+      "date": "2026-02-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "House subcommittee offered",
+      "date": "2026-02-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends reporting with substitute (7-Y 3-N)",
+      "date": "2026-02-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Placed on Education Agenda",
+      "date": "2026-02-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Incorporates HB1069 (Laufer)",
+      "date": "2026-02-11",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Incorporates HB780 (Callsen)",
+      "date": "2026-02-11",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Incorporates HB939 (Franklin, L.V.)",
+      "date": "2026-02-11",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Reported from Education with substitute (14-Y 7-N)",
+      "date": "2026-02-11",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Committee substitute printed 26107251D-H1",
+      "date": "2026-02-11",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Read first time",
+      "date": "2026-02-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Read second time",
+      "date": "2026-02-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "committee substitute agreed to",
+      "date": "2026-02-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Engrossed by House - committee substitute",
+      "date": "2026-02-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Read third time and passed House (62-Y 35-N 0-A)",
+      "date": "2026-02-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Constitutional reading dispensed (on 1st reading)",
+      "date": "2026-02-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Health",
+      "date": "2026-02-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB1385)",
+      "date": "2026-02-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Reported from Education and Health with substitute (10-Y 5-N)",
+      "date": "2026-02-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Rules suspended",
+      "date": "2026-02-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Constitutional reading dispensed  Block Vote (on 2nd reading) (37-Y 0-N 0-A)",
+      "date": "2026-02-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Passed by for the day  Block Vote (Voice Vote)",
+      "date": "2026-02-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Committee substitute printed 26108794D-S1",
+      "date": "2026-02-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Read third time",
+      "date": "2026-03-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Education and Health Substitute agreed to",
+      "date": "2026-03-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Engrossed by Senate - committee substitute",
+      "date": "2026-03-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Passed Senate with substitute (20-Y 20-N 0-A)",
+      "date": "2026-03-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB1385)",
+      "date": "2026-03-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Senate substitute rejected by House (1-Y 94-N 0-A)",
+      "date": "2026-03-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Senate insisted on amendments (40-Y 0-N 0-A)",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Senate requested conference committee",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "House acceded to request",
+      "date": "2026-03-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Conferees appointed by Senate",
+      "date": "2026-03-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Senate Conferees: Deeds, Locke, Pillion, Surovell",
+      "date": "2026-03-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Conferees appointed by House",
+      "date": "2026-03-11",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "House Conferees: Franklin of Montgomery, Carr, Zehr",
+      "date": "2026-03-11",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Conference substitute printed 26109947D-H2",
+      "date": "2026-03-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Conference Report released",
+      "date": "2026-03-14",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Passed by temporarily",
+      "date": "2026-03-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Conference report agreed to by Senate (21-Y 18-N 0-A)",
+      "date": "2026-03-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Passed by temporarily",
+      "date": "2026-03-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Conference report agreed to by House (62-Y 34-N 0-A)",
+      "date": "2026-03-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Enrolled",
+      "date": "2026-03-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "enrolled"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Bill text as passed House and Senate (HB1385ER)",
+      "date": "2026-03-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Signed by President",
+      "date": "2026-03-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB1385)",
+      "date": "2026-03-31",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Signed by Speaker",
+      "date": "2026-03-31",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Enrolled Bill communicated to Governor on March 31, 2026",
+      "date": "2026-03-31",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "enrolled",
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Governor's Action Deadline 11:59 p.m., April 13, 2026",
+      "date": "2026-03-31",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Governor's recommendation received by House",
+      "date": "2026-04-13",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-veto-line-item"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Governor's Recommendation",
+      "date": "2026-04-13",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Governor's substitute printed (HB1385H3)",
+      "date": "2026-04-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Governor's substitute printed (HB1385H3)",
+      "date": "2026-04-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Passed by for the day",
+      "date": "2026-04-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Passed by for the day",
+      "date": "2026-04-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Communicated to Governor",
+      "date": "2026-04-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Governor's Action Deadline 11:59 p.m., May 23, 2026",
+      "date": "2026-04-23",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Governor's Veto Received by House",
+      "date": "2026-05-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Vetoed by Governor",
+      "date": "2026-05-19",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-veto"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Lily V. Franklin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Lily V. Franklin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Betsy B. Carr",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Betsy B. Carr\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 26105297D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB1385/text/HB1385",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-21",
+      "classification": ""
+    },
+    {
+      "note": "Committee substitute printed 26107251D-H1",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB1385/text/HB1385H1",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-02-11",
+      "classification": ""
+    },
+    {
+      "note": "Committee substitute printed 26108794D-S1",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB1385/text/HB1385S1",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-02-27",
+      "classification": ""
+    },
+    {
+      "note": "Conference substitute printed 26109947D-H2",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB1385/text/HB1385H2",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-03-14",
+      "classification": ""
+    },
+    {
+      "note": "HB1385ER",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB1385/text/HB1385ER",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-03-30",
+      "classification": ""
+    },
+    {
+      "note": "HB1385H3",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB1385/text/HB1385H3",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-04-14",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB1385F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1131948.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Fiscal Impact Statement: HB1385ERF122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1214857.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Fiscal Impact Statement: HB1385H1F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1169828.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Fiscal Impact Statement: HB1385S1F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1190887.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/HB1385",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:24Z"
+  }
+}

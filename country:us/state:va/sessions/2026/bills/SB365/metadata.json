@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB365",
+  "title": "Fostering Access, Innovation, and Responsibility in Artificial Intelligence Act; established.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Fostering Access, Innovation, and  Responsibility in Artificial Intelligence Act established. Establishes the Fostering Access, Innovation, and Responsibility  in Artificial Intelligence Act (FAIR AI Act) that requires a developer  of a base artificial intelligence model, as defined in the bill, to clearly and  conspicuously disclose, in a manner that is appropriate for the medium of the  content and is easily accessible to the user of such model, in the terms of  service governing the use of such model, certain elements related to the  artificial intelligence system. The bill creates the FAIR AI Enforcement Fund  for the purpose of supporting agency enforcement of artificial intelligence  system misuse, bias, and workforce disruption. Finally, the bill limits the  defenses available in any criminal or civil action against a defendant that is alleged to have developed, modified, or deployed  an artificial intelligence system that caused harm to a plaintiff. The bill has  a delayed effective date of July 1, 2027."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb365"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26104938D",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on General Laws and Technology",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Senate committee amendments offered",
+      "date": "2026-02-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Continued to next session in General Laws and Technology (14-Y 0-N 1-A)",
+      "date": "2026-02-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Pekarsky",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Pekarsky\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26104938D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB365/text/SB365",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-13",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Amendment: SB365ASC1",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB365/text/SB365ASC1",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB365",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:25Z"
+  }
+}

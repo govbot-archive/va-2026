@@ -1,0 +1,155 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB387",
+  "title": "Occoquan Reservoir; low-flow protections for drinking water safe yield.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Occoquan Reservoir; low-flow protections for drinking water  safe yield. Requires any Virginia Pollutant Discharge Elimination System  Permit issued after July 1, 2026, authorizing the diversion of sewage or reclaimed  water from a publicly owned treatment works for reuse that would otherwise  discharge into the Occoquan Reservoir, the Occoquan River, Bull Run, or any of  their tributaries above the Occoquan Reservoir to incorporate certain low-flow  protection requirements for drinking water safe yield if the total diversion  amount allowed by the permit exceeds 500,000 gallons per day. The bill also  prohibits the issuance of any Virginia Water Protection Permit after July 1,  2026, authorizing the withdrawal of water for consumptive uses from the  Occoquan Reservoir, the Occoquan River, Bull Run, or any of their tributaries  above the Occoquan Reservoir for any purpose other than agricultural or  irrigation purposes or for continued operation, expansion, or relocation of  existing public water supply withdrawals."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-hb387"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26102453D",
+      "date": "2026-01-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:20Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Agriculture, Chesapeake and Natural Resources",
+      "date": "2026-01-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:20Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB387)",
+      "date": "2026-01-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:20Z"
+      }
+    },
+    {
+      "description": "Placed on Agriculture, Chesapeake and Natural Resources Agenda",
+      "date": "2026-01-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:20Z"
+      }
+    },
+    {
+      "description": "Placed on Agriculture, Chesapeake and Natural Resources Agenda",
+      "date": "2026-02-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:20Z"
+      }
+    },
+    {
+      "description": "Placed on Agriculture, Chesapeake and Natural Resources Agenda",
+      "date": "2026-02-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:20Z"
+      }
+    },
+    {
+      "description": "Tabled in Agriculture, Chesapeake and Natural Resources (22-Y 0-N)",
+      "date": "2026-02-11",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:20Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Krizek",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Krizek\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26102453D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB387/text/HB387",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-12",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB387F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1097161.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/HB387",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:20Z"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB809",
+  "title": "Alcoholic beverage control; manufacturer license, small commercial winery, sale at events.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Alcoholic beverage control; manufacturer license; small  commercial winery; sale at events. Allows a licensed small commercial  winery, defined in the bill, to sell at retail (i) wine manufactured by such licensee, (ii) wine manufactured by a contract winemaking facility  with which the licensee has entered into an agreement pursuant to regulations of the Board of Directors of the Virginia Alcoholic Beverage  Control Authority, and (iii) wine purchased  from a wholesale wine licensee at the site of an event licensed by the Board  and conducted for the purpose of featuring and educating the consuming public  about wine. The bill specifies that such small commercial wineries shall be  limited to five such events per year."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb809"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 26104881D",
+      "date": "2026-01-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Rehabilitation and Social Services",
+      "date": "2026-01-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB809)",
+      "date": "2026-02-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Stricken at request of Patron in Rehabilitation and Social Services (13-Y 0-N)",
+      "date": "2026-02-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Stuart",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Stuart\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 26104881D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB809/text/SB809",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-23",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB809F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1116175.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB809",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:25Z"
+  }
+}

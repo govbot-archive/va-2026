@@ -1,0 +1,101 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB474",
+  "title": "Atlantic Menhaden Research Fund; established, report.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Institute of Marine Science; Atlantic Menhaden  Research Fund established; report. Establishes the Atlantic Menhaden  Research Fund to be used by the Virginia Institute of Marine Science (VIMS), in  collaboration with Virginia Marine Resources Commission (VMRC) and relevant  stakeholders, to produce research relating to Atlantic menhaden necessary to  inform a scientifically defensible and ecologically meaningful harvest limit  for Atlantic menhaden in the Chesapeake Bay and an annual report summarizing  such research. VIMS is directed to annually report its progress, findings,  recommendations, and a proposal for expenditures and disbursements from the  Fund for the following year to the Chairs of the House Committee on  Agriculture, Chesapeake and Natural Resources and the Senate Committee on  Agriculture, Conservation and Natural Resources, the Secretary of Natural and  Historic Resources, the Ecological Reference Point Work Group of the Atlantic  States Marine Fisheries Commission, and the Menhaden Management Advisory  Committee of VMRC no later than October 1 of each year."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb474"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26103641D",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:20Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Finance and Appropriations",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:20Z"
+      }
+    },
+    {
+      "description": "Continued to next session in Finance and Appropriations (14-Y 0-N)",
+      "date": "2026-02-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:20Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Marsden",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Marsden\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26103641D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB474/text/SB474",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-13",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB474",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:20Z"
+  }
+}

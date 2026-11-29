@@ -1,0 +1,349 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB1162",
+  "title": "State correctional facilities; required education or vocational training.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "State correctional facilities; required education or  vocational training; earned sentence credits classification levels. Requires  a prisoner in a state correctional facility, as a part of his reentry plan  developed and implemented by the Department of Corrections, to complete a high  school equivalency test or vocational, technical, or other certification prior  to such prisoner's release. The bill also provides that the annual review of a  prisoner's classification level for earned sentence credits shall include such  prisoner's quantifiable or measurable progress, as available, in any programs,  job assignments, and educational curricula in which  he is participating, such as test scores achieved or completion of a high  school equivalency test or other trade or vocational certification."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-hb1162"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26103663D",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:26Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Public Safety",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:26Z"
+      }
+    },
+    {
+      "description": "Assigned HMPPS sub: Subcommittee #2",
+      "date": "2026-01-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:26Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB1162)",
+      "date": "2026-02-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:26Z"
+      }
+    },
+    {
+      "description": "Placed on Public Safety Agenda",
+      "date": "2026-02-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:26Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends continuing to  (Voice Vote)",
+      "date": "2026-02-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:26Z"
+      }
+    },
+    {
+      "description": "Placed on Public Safety Agenda",
+      "date": "2026-02-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:26Z"
+      }
+    },
+    {
+      "description": "Continued to next session in Public Safety (Voice Vote)",
+      "date": "2026-02-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:26Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Wendell S. Walker",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Wendell S. Walker\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jason S. Ballard",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jason S. Ballard\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mike A. Cherry",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike A. Cherry\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mitchell Cornett",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mitchell Cornett\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Will Davis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Will Davis\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Hyland F. \"Buddy\" Fowler, Jr.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hyland F. \\\"Buddy\\\" Fowler, Jr.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Karen Hamilton",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Karen Hamilton\"}",
+      "organization_id": null
+    },
+    {
+      "name": "M. Keith Hodges",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"M. Keith Hodges\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Terry G. Kilgore",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Terry G. Kilgore\"}",
+      "organization_id": null
+    },
+    {
+      "name": "James A. \"Jay\" Leftwich",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James A. \\\"Jay\\\" Leftwich\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ellen H. McLaughlin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ellen H. McLaughlin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "James W. Morefield",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James W. Morefield\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Delores Oates",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Delores Oates\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Justin Pence",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Justin Pence\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Eric Phillips",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eric Phillips\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Chris S. Runion",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Chris S. Runion\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Anne Ferrell Tata",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Anne Ferrell Tata\"}",
+      "organization_id": null
+    },
+    {
+      "name": "H. Otto Wachsmann, Jr.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"H. Otto Wachsmann, Jr.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Michael J. Webert",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michael J. Webert\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Madison Whittle",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Madison Whittle\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Bill Wiley",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bill Wiley\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Wren M. Williams",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Wren M. Williams\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tony O. Wilt",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tony O. Wilt\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Thomas C. Wright, Jr.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Thomas C. Wright, Jr.\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26103663D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB1162/text/HB1162",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-14",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB1162F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1107932.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/HB1162",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:26Z"
+  }
+}

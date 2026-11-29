@@ -1,0 +1,133 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB216",
+  "title": "Health insurance; coverage for prosthetic and custom orthotic devices and components, reports.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Health insurance; State Plan for Medical Assistance;  coverage for prosthetic and custom orthotic devices and components; reports. Amends  provisions related to health insurance coverage for prosthetic devices and components  to include custom orthotic devices and components. Under the bill, such  coverage does not include repair and replacement due to theft or loss and may  include more than one prosthetic or custom orthotic device when medically  necessary, as determined by an enrollee's provider. The bill prohibits an  insurer from denying coverage for a prosthetic or custom orthotic device for an  individual with limb loss, limb absence, or limb impairment that would  otherwise be covered for a nondisabled individual  seeking medical or surgical intervention. The bill requires health plans that  provide such coverage to include language describing an enrollee's rights  related to coverage for prosthetic and custom orthotic devices and provide a  written explanation of any claim denials.   The bill also directs the Department of  Medical Assistance Services to seek the necessary permissions from the Centers  for Medicare and Medicaid Services to provide  payment of medical assistance for prosthetic and custom orthotic devices,  subject to the same requirements as insurers. Such payment  is conditional on the Department obtaining all necessary approvals and federal  financial participation. The bill sunsets on July 1, 2027, if such approval and  federal financial participation is not obtained.   The bill directs the health insurance carriers, the Department  of Medical Assistance Services, and any managed care plan administering  Medicaid benefits in the Commonwealth to submit reports to the Health Insurance  Reform Commission regarding implementation of the provisions of the bill during  plan years 2027 and 2028."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-hb216"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26104550D",
+      "date": "2026-01-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Labor and Commerce",
+      "date": "2026-01-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Assigned HCL sub: Subcommittee #1",
+      "date": "2026-01-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Placed on Labor and Commerce Agenda",
+      "date": "2026-01-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends laying on the table (9-Y 0-N)",
+      "date": "2026-01-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Left in Labor and Commerce",
+      "date": "2026-02-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Helmer",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Helmer\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26104550D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB216/text/HB216",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-07",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/HB216",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:24Z"
+  }
+}

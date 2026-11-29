@@ -1,0 +1,154 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB1376",
+  "title": "Urban Public-Private Partnership Redevelopment Fund; funding requirements, report.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Urban Public-Private Partnership Redevelopment Fund;  funding requirements; report. Revises the Urban Public-Private Partnership  Redevelopment Fund by expanding the qualifying private entities available for  partnership with a local government for the redevelopment of local sites,  removing the existing $500,000 grant cap for such local government, and  eliminating the requirement that each grant be conditioned upon a 100 percent  match of funds by the local government. The bill requires the Department of  Housing and Community Development (the Department), on or before December 1 of  each year, to submit a report to the Secretary of Commerce and Trade, the  Governor, and the Chairs of the House Committee on  Appropriations and the Senate Committee on Finance and Appropriations,  including the number of projects funded and the costs of the Fund. In addition, the bill directs the Department to convene a  work group to develop appropriate criteria and guidelines for the  administration of the grant program established by the Fund, including for (i)  how to prioritize awards for (a) localities experiencing an above average and  high level of fiscal stress as designated by the Commission on Local Government  and (b) localities experiencing a significant decrease in commercial real  estate assessments and (ii) the amount and type of local match, including both  requirements that consider monetary contributions and non-monetary  contributions. The bill requires the work group to include representatives of  the Department, the Virginia Association of Counties, the Virginia First Cities  Coalition, the Virginia Municipal League, and the Virginia Economic Developers  Association and to report its findings and recommendations to the General  Assembly by November 1, 2026. Under current law, the Board of Housing and  Community Development is directed to develop guidelines for administration of  the Fund. Finally, the bill repeals the Housing Revitalization Zone Act."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-hb1376"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 26102021D",
+      "date": "2026-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Counties, Cities and Towns",
+      "date": "2026-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB1376)",
+      "date": "2026-01-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Assigned HCCT sub: Subcommittee #1",
+      "date": "2026-01-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Placed on Counties, Cities and Towns Agenda",
+      "date": "2026-01-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends continuing to  (Voice Vote)",
+      "date": "2026-01-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Continued to next session in Counties, Cities and Towns (Voice Vote)",
+      "date": "2026-01-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Gretchen M. Bulova",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Gretchen M. Bulova\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 26102021D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB1376/text/HB1376",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-21",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB1376F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1096259.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/HB1376",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:23Z"
+  }
+}

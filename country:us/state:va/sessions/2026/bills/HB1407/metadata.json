@@ -1,0 +1,122 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB1407",
+  "title": "Charitable gaming; veterans service organizations, use of proceeds.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Charitable gaming; veterans service organizations; use of  proceeds. Amends charitable gaming law to allow certain organizations, as a  condition of receiving a charitable gaming permit or authorization to conduct  electronic gaming, to use (i) with respect to charitable gaming other than  electronic gaming, a predetermined percentage of its charitable gaming adjusted  gross receipts, not to exceed 25 percent; and (ii)  with respect to electronic gaming, a predetermined percentage of its electronic  gaming adjusted gross receipts, not to exceed 25 percent; however, at no time  shall such predetermined percentage be calculated at an amount equal to or less than 10 percent of its gross receipts derived  from electronic gaming less the amount of prize money paid out to players. The  bill adds to the definition of 'organization' any organization that  is exempt from income tax pursuant to ? 501(c)(19)  of the Internal Revenue Code and is operated, and  has always been operated, to provide benefits to  veterans of the United States Armed Forces. The bill  has a delayed effective date of January 1, 2027."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-hb1407"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 26105054D",
+      "date": "2026-01-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on General Laws",
+      "date": "2026-01-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB1407)",
+      "date": "2026-02-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Left in Committee General Laws",
+      "date": "2026-02-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "May Nivar",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"May Nivar\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 26105054D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB1407/text/HB1407",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-22",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB1407F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1107979.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/HB1407",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:24Z"
+  }
+}

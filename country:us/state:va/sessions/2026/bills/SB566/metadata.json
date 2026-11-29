@@ -1,0 +1,115 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB566",
+  "title": "Virginia Workforce Housing Assistance Program; established, report.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Workforce  Housing Assistance Program; report. Establishes  the Virginia Workforce Housing Assistance Program to provide grants to eligible  employers, defined in the bill, that set up housing down payment assistance  programs for employees in amounts equal to the lesser of 15 percent of housing  down payment assistance expenses incurred by an eligible employer during the  fiscal year or $25,000. The bill specifies that an eligible employer may only  receive grants in the aggregate of up to $150,000 across all fiscal years or  $250,000 for housing down payment assistance expenses incurred for employees in  certain fiscally stressed localities. The bill requires weighting grants  according to the household income of participating employees, as measured  against the area median income (AMI) for the locality in which the dwelling is located. Any  participating employee shall have an annual household income at or below 120  percent of the AMI for the locality in which the employee's  dwelling is located and have never owned or purchased under contract for deed,  either individually or jointly, a single-family residence in the Commonwealth  or outside of the Commonwealth. The bill has an expiration  date of July 1, 2028."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb566"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26105278D",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on General Laws and Technology",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Assigned GL&T sub: Housing",
+      "date": "2026-01-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in General Laws and Technology (10-Y 5-N)",
+      "date": "2026-01-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Sturtevant",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Sturtevant\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26105278D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB566/text/SB566",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-14",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB566",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:22Z"
+  }
+}

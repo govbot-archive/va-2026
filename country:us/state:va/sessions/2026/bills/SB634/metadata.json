@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB634",
+  "title": "Petition for modification of a sentence; eligibility, procedures, report.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Petition for modification of a sentence; eligibility;  procedures; report. Provides procedures for individuals serving a sentence  for certain felony convictions or a combination of such convictions who remain  incarcerated in a state or local correctional facility or secure facility and  meet certain criteria to petition the circuit court that entered the original  judgment or order to (i) suspend the unserved portion of such sentence or run  the unserved portion of such sentence concurrently with another sentence, (ii)  place such person on probation for such time as the court shall determine, or  (iii) otherwise modify the sentence imposed. Depending on the type of  conviction, the bill allows the court to grant a hearing on such petition after  an individual has served at least 25 years for certain offenses, after 20 years  for certain other offenses, and after 15 years for any other felony conviction  not specified. The bill directs the Department of Corrections to convene a work  group of relevant stakeholders to (a) consider and  recommend best practices for implementation of the bill and  (b) evaluate and recommend updates to victim notification systems. The  work group shall complete its meetings by November 1, 2026, and report its  findings and recommendations to the General Assembly no later than December 1,  2026."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb634"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26104846D",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Referred to Committee for Courts of Justice",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB634)",
+      "date": "2026-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Stricken at request of Patron in Courts of Justice (15-Y 0-N)",
+      "date": "2026-02-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Deeds",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Deeds\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26104846D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB634/text/SB634",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-14",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB634F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1103909.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB634",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:25Z"
+  }
+}

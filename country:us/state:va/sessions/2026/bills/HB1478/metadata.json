@@ -1,0 +1,132 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB1478",
+  "title": "In-person visitation; policies and procedures at certain facilities.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "In-person visitation policies and procedures at certain facilities.  Requires training centers operated by the Department of  Behavioral Health and Developmental Services (the  Department), hospitals,  nursing homes, certified  nursing facilities, hospices or hospice facilities, assisted living facilities,  and intermediate care facilities to establish  certain in-person visitation policies and procedures. The bill (i) requires that such policies and  procedures include screening,  personal protective equipment, and other infection control protocols for  visitors; (ii) prohibits such policies from  requiring the visitor to provide proof of immunization or vaccination; (iii)  requires such policies and procedures to allow consensual physical contact  between the visitor and the resident, client, or patient of the facility; (iv) authorizes the resident, client, or patient to  designate an essential caregiver and establishes requirements related to  essential caregivers; (v) requires that such policies and procedures allow in-person visitation under  certain circumstances; (vi) provides that such policies and procedures may require visitors to  agree in writing to follow such policies and procedures;  (vii) authorizes facilities to suspend in-person visitation of visitors for violations of such agreement;  (viii) requires facilities to make such  policies and procedures available to the Department for review when applying for initial licensure,  licensure renewal, or change of ownership; and (ix)  requires facilities and the Department to make such policies and  procedures easily accessible on their websites."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-hb1478"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 26105560D",
+      "date": "2026-01-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Health and Human Services",
+      "date": "2026-01-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Placed on Health and Human Services Agenda",
+      "date": "2026-02-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB1478)",
+      "date": "2026-02-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Stricken from docket by Health and Human Services (22-Y 0-N)",
+      "date": "2026-02-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Will Davis",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Will Davis\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 26105560D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB1478/text/HB1478",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-23",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB1478F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1107360.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/HB1478",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:25Z"
+  }
+}

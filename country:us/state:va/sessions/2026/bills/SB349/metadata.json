@@ -1,0 +1,155 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB349",
+  "title": "Virginia Residential Landlord and Tenant Act; pre-tenancy fees.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Residential Landlord and Tenant Act; Manufactured Home Lot Rental Act; pre-tenancy fees. Prohibits a landlord from charging or collecting any fee that is not a pre-tenancy fee as described in the bill and limits the charging or collection of such pre-tenancy fees to either prior to or upon the execution of a rental agreement. The bill requires a landlord to, prior to requesting or collecting any payment or information about a prospective tenant and prior to exhibiting the dwelling unit to a prospective tenant, notify the prospective tenant of any pre-tenancy fees in writing or by posting in a manner accessible to a prospective tenant. The bill provides that no landlord shall charge any fee to a prospective tenant prior to exhibiting the dwelling unit to the prospective tenant, unless the prospective tenant agrees to waive such requirement.The bill allows a landlord to collect a pet deposit, defined in the bill as separate from a security deposit, from a tenant if a pet is occupying the dwelling unit. The bill provides that no security deposit or pet deposit may be applied by the landlord toward (i) the cost of professional services or (ii) the cost of materials and labor performed by the landlord or an employee of the landlord, unless such costs are (a) reasonably necessary to return the premises to the same condition as the condition of the premises at the start of the rental agreement, less reasonable wear and tear, and (b) the landlord provides a receipt reflecting such costs to the tenant. The bill also reduces from two months of rent to one month of rent the maximum security deposit amount and decreases from 45 days to 30 days the amount of time after the termination date of the tenancy or the date the tenant vacates the dwelling unit, whichever occurs last, that the landlord shall provide a written notice to the tenant of the itemized charges deducted from the security deposit and applies the same provisions to pet deposits.The bill also provides that nothing shall be construed to allow an owner, manager, or operator of a residential building to charge a tenant for water, sewer, electrical, natural gas, oil, or other utilities if the utility is supplied directly to the tenant.Finally, the bill applies the provisions of law relating to the rental application process and administrative or renewal fees, as amended by this bill, to the Manufactured Home Lot Rental Act."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb349"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26104785D",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on General Laws and Technology",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Assigned GL&T sub: Housing",
+      "date": "2026-01-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB349)",
+      "date": "2026-01-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Senate committee offered",
+      "date": "2026-02-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Continued to next session in General Laws and Technology (15-Y 0-N)",
+      "date": "2026-02-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Senate committee offered",
+      "date": "2026-02-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "VanValkenburg",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"VanValkenburg\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26104785D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB349/text/SB349",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-13",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB349F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1096761.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB349",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:23Z"
+  }
+}

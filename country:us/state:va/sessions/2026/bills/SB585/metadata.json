@@ -1,0 +1,125 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB585",
+  "title": "Virginia Fair Housing Law, et al.; personalized algorithmic pricing disclosures, prohibitions.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Fair Housing Law; Virginia Residential Property  Disclosure Act; Virginia Residential Landlord and Tenant Act; personalized  algorithmic pricing disclosures; prohibitions; civil penalties; civil actions.  Prohibits, for purposes of the Virginia Fair Housing Law and the Virginia  Residential Landlord and Tenant Act (VRLTA), certain discriminatory uses of  protected class data, defined in the bill, in the sale or rental of a dwelling.  The bill requires, when applicable, disclosure of the use of personalized  algorithmic pricing, defined in the bill, for purposes of the Virginia  Residential Property Disclosure Act and the VRLTA.  Under the VRLTA, the bill prohibits a landlord from  facilitating an agreement between or among two or more landlords to not compete  with respect to any dwelling unit, including by operating or licensing  software, a data analytics service, or an algorithmic device that performs a coordinating  function, defined in the bill, on behalf of or between and among such  landlords. The bill also prohibits a landlord and a multiple listing service, defined  in the bill, from setting or  adjusting rent prices, rental agreement terms, occupancy levels, or  other rental agreement terms and conditions in one or more of his dwelling  units based on recommendations from software, a data  analytics service, or an algorithmic device  performing a coordinating function.  The bill allows the Attorney General to seek an injunction and  civil penalties to restrain certain violations of the bill and allows any  injured individual to bring a civil action to recover the greater of actual or  statutory damages and reasonable attorney fees."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb585"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26104984D",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on General Laws and Technology",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Assigned GL&T sub: Housing",
+      "date": "2026-01-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Senate subcommittee offered",
+      "date": "2026-01-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in General Laws and Technology with letter (15-Y 0-N)",
+      "date": "2026-02-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Salim",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Salim\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26104984D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB585/text/SB585",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-14",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB585",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:23Z"
+  }
+}

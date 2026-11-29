@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB473",
+  "title": "Occoquan Reservoir; low-flow protections for drinking water safe yield.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Occoquan Reservoir; low-flow protections  for drinking water safe yield. Requires any Virginia Pollutant Discharge  Elimination System Permit issued after July 1, 2026, authorizing the diversion  of sewage or reclaimed water from a publicly owned treatment works for reuse  that would otherwise discharge into the Occoquan Reservoir, the Occoquan River,  Bull Run, or any of their tributaries above the Occoquan Reservoir to  incorporate certain low-flow protection requirements for drinking water safe  yield if the total diversion amount allowed by the permit exceeds 500,000  gallons per day. The bill also prohibits the issuance of any Virginia Water  Protection Permit after July 1, 2026, authorizing the withdrawal of water for consumptive  uses from the Occoquan Reservoir, the Occoquan River, Bull Run, or any of their  tributaries above the Occoquan Reservoir for any purpose other than  agricultural or irrigation purposes or for continued operation, expansion, or  relocation of existing public water supply withdrawals."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb473"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26103794D",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Agriculture, Conservation and Natural Resources",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB473)",
+      "date": "2026-01-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Continued to next session in Agriculture, Conservation and Natural Resources (12-Y 0-N)",
+      "date": "2026-02-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Marsden",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Marsden\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26103794D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB473/text/SB473",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-13",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB473F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1097175.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB473",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:22Z"
+  }
+}

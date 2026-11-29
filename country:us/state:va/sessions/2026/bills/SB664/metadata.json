@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB664",
+  "title": "Internal Revenue Code and state taxation; conformity of tax laws of the Commonwealth.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Conformity of the tax laws of the Commonwealth to the  Internal Revenue Code and state taxation.  Provides that Virginia will deconform from certain provisions of the Internal  Revenue Code for state income tax purposes,  including the suspension of the overall limitation on itemized deductions, the  bonus depreciation allowance for certain assets, the limitation on the election  to expense certain depreciable business assets, the deduction for domestic  research or experimental expenditures, and the modification of the limitation  on business interest.  The bill also provides that Virginia will not conform to (i) any amendment of the Internal  Revenue Code enacted on or after January 1, 2026, with a projected  impact that would increase or decrease general fund revenues by any amount in  the fiscal year in which the amendment was enacted or any of the succeeding  four fiscal years and (ii) all amendments enacted on or after January 1, 2026,  if the cumulative projected impact of such amendments would increase or  decrease general fund revenues by any amount in the fiscal year in which the  amendments were enacted or any  of the succeeding four fiscal years, but Virginia will still conform to  any federal tax changes that the General Assembly subsequently adopts and to  any federal tax extenders.  Under current law, Virginia conforms to federal tax changes as  soon as they are enacted by Congress, with certain exceptions. However, the  twelfth enactment of the 2025 Appropriation Act temporarily paused rolling  conformity generally for any federal tax changes enacted on or after January 1,  2025, but before January 1, 2027, and thereby still required Virginia to  conform to any federal tax changes that the General Assembly subsequently  adopts and to any federal tax extenders."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb664"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26101004D",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Finance and Appropriations",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact statement From TAX (1/31/2026 1:49 pm)",
+      "date": "2026-01-31",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Left in Finance and Appropriations",
+      "date": "2026-02-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Lucas",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Lucas\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26101004D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB664/text/SB664",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-14",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB664F161",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1105385.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB664",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:22Z"
+  }
+}

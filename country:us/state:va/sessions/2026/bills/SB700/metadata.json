@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB700",
+  "title": "Large-Scale Electricity Consumer Infrastructure Impact Fund; created.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Large-Scale Electricity Consumer Infrastructure Impact  Fund. Establishes the Large-Scale Electricity Consumer Infrastructure  Impact Fund (the Fund) for the purposes of offsetting  infrastructure replacement and enhancement costs incurred by utilities that are directly attributable to the electricity demand  of large-scale electricity consumers and providing bill credits to residential  customers to offset rate increases due to the electricity demand of large-scale  electricity consumers.  The bill requires each large-scale electricity consumer  operating in the Commonwealth to remit an annual infrastructure impact fee in  an amount determined and assessed by the State Corporation Commission (the Commission) based on energy usage and demand in  megawatts and square footage of the large-scale electricity consumer.  Additionally, the bill requires each locality that gives  final approval for the construction or operation of a large-scale electricity  consumer on or after January 1, 2028, to remit an annual infrastructure impact  fee to the Commission in an amount equal to five percent of the total annual  tax revenue received by the locality that is directly or indirectly attributable  to the construction or operation of each such large-scale electricity consumer.  All fees collected from such assessments shall be  deposited into the Fund."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb700"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26105341D",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Finance and Appropriations",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from State Corporation Commission (SB700)",
+      "date": "2026-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Continued to next session in Finance and Appropriations (15-Y 0-N)",
+      "date": "2026-02-12",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Srinivasan",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Srinivasan\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26105341D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB700/text/SB700",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-14",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB700F171",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1103762.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB700",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:24Z"
+  }
+}

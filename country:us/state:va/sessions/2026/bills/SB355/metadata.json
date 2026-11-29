@@ -1,0 +1,101 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB355",
+  "title": "Local anti-rent gouging authority; civil penalty.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Local anti-rent gouging authority; civil  penalty. Provides that any locality may by ordinance adopt anti-rent  gouging provisions. The bill provides for notice and a public hearing prior to  the adoption of such ordinance and specifies that all landlords who are under  the ordinance may be required to give at least 90 days' written notice of a  rent increase and cannot increase the rent by more than the locality's  calculated allowance, not to exceed three percent, and states that such  allowance is effective for a 12-month period beginning July 1 each year. The  bill requires the locality to publish such allowance on its website by June 1  of each year. Certain facilities, as outlined in the bill, are exempt from such  ordinance. The bill also requires a locality adopting an anti-rent gouging  ordinance to establish an anti-rent gouging board to establish rules and  procedures by which landlords may apply for and be granted exemptions from the  rent increase limits set by the ordinance or delegate such duties and functions  to an existing local board, department, or agency. The bill also requires the  anti-rent gouging board to establish a fair return on investment rent increase  exemption to the annual anti-rent gouging allowance where necessary to offset  increased operating expenses. Finally, the bill provides that a locality shall  establish a civil penalty for failure to comply with the requirements set out  in its ordinance."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb355"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26105028D",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Local Government",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Continued to next session in Local Government (11-Y 4-N)",
+      "date": "2026-02-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Boysko",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Boysko\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26105028D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB355/text/SB355",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-13",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB355",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:21Z"
+  }
+}

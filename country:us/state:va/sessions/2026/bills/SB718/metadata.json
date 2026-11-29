@@ -1,0 +1,122 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB718",
+  "title": "Virginia National Guard; power of Governor to summon in certain circumstances.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia National Guard; power of  Governor to summon in certain circumstances; mobilization under federal  authority; annual report. Provides that the Governor, within 48 hours of  ordering the deployment of the Virginia National Guard, shall inform, in  writing, the General Assembly of such deployment. The bill also provides that  the Governor shall summon the General Assembly if he wishes for such a  deployment to continue for longer than two weeks, and the General Assembly may  pass a joint resolution by simple majority authorizing the continuation of such  deployment. The bill also requires the Adjutant General to submit an annual  report to the General Assembly detailing federal and state  deployments of the Virginia National Guard and other matters relating to  retention, readiness, funding, and resources.   The bill clarifies that the Virginia  National Guard's role in counterdrug operations is limited to that of support,  as opposed to direct law enforcement. The bill also prohibits the Governor from  calling forth the Virginia National Guard for the purpose of intimidating,  threatening, or coercing, or attempting to  intimidate, threaten, or coerce, a person in giving  his vote or ballot or to deter or prevent such person from voting.  The bill provides several measures to be followed in the event  of Virginia National Guard mobilization under  federal authority either within or outside the Commonwealth, and such measures  are enumerated within the bill."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb718"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 26105292D",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on General Laws and Technology",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB718)",
+      "date": "2026-01-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Stricken at request of Patron in General Laws and Technology (13-Y 0-N)",
+      "date": "2026-02-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "VanValkenburg",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"VanValkenburg\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 26105292D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB718/text/SB718",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-14",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB718F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1098435.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB718",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:21Z"
+  }
+}

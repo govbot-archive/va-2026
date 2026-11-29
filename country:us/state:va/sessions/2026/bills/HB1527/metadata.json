@@ -1,0 +1,112 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB1527",
+  "title": "Sports betting; exception on NCAA Division I sports.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Sports betting; NCAA Division I sports. Creates an  exception to the prohibition on placing or accepting bets on Virginia college  sports by allowing such bets to be placed or accepted on Virginia colleges  participating in an NCAA Division I competition for  a given sport. The bill also imposes a tax of 50 percent on permit holders for  bets placed on NCAA Division I sports played at Virginia colleges and universities  and directs the Virginia Lottery to allocate 100 percent of such tax revenue to  the NCAA Division I Sports Betting Fund, created in the bill, for the purpose  of supporting NCAA Division I college and university athletic programs in the  Commonwealth. The bill's effective date is contingent upon the enactment of  legislation by the General Assembly that establishes a Virginia Gaming  Commission or other similar agency for the purposes of overseeing legal forms  of gaming in the Commonwealth."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-hb1527"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 26105946D",
+      "date": "2026-01-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Unanimous consent to introduce",
+      "date": "2026-01-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on General Laws",
+      "date": "2026-01-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Left in Committee General Laws",
+      "date": "2026-02-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Garrett McGuire",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Garrett McGuire\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 26105946D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB1527/text/HB1527",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-29",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/HB1527",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:23Z"
+  }
+}

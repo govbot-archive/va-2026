@@ -1,0 +1,145 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB24",
+  "title": "Concealed handgun permits; reciprocity with other states.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Concealed handgun permits; reciprocity with other states. Provides  that the Superintendent of State Police, in consultation with the Office of the  Attorney General, shall determine whether other states meet the statutory  qualifications for Virginia to recognize the concealed handgun permit of a  person from such other state. Under current law, any out-of-state permit is  recognized in the Commonwealth, provided that (i) the issuing authority  provides the means for instantaneous verification of the validity of all such  permits or licenses issued within that state, accessible 24 hours a day; (ii)  the permit or license holder carries a photo identification issued by a  government agency of any state or by the U.S. Department of Defense or U.S. Department  of State and displays the permit or license and such identification upon demand  by a law-enforcement officer; and (iii) the permit or license holder has not  previously had a Virginia concealed handgun permit revoked. The bill prevents a  Virginia resident, except for an active duty service member or such service  member's spouse, who has not been issued a valid resident concealed handgun  permit from using a concealed handgun or concealed weapon permit or license  issued by another state to carry a concealed handgun in the Commonwealth. The  foregoing provisions of the bill have a delayed effective date of July 1, 2027.  The bill requires the Superintendent of State Police, in  consultation with the Office of the Attorney General, to review any agreements  for reciprocal recognition that are in place with any other states as of July  1, 2026, to determine whether the requirements and qualifications of those  states' laws are adequate to prevent possession of a permit or license by  persons who would be denied a permit in the Commonwealth and revoke any  reciprocity agreement or recognition of any states that do not meet such  requirements or qualifications by December 1, 2026. The bill requires the  Attorney General to provide a written explanation for any determination that a  state's laws are adequate to prevent possession of such permit or license by  persons who would be denied such permit in the Commonwealth."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-hb24"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26100344D",
+      "date": "2025-12-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Public Safety",
+      "date": "2025-12-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Assigned HMPPS sub: Firearms",
+      "date": "2026-02-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "House subcommittee offered",
+      "date": "2026-02-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB24)",
+      "date": "2026-02-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Left in Committee Public Safety",
+      "date": "2026-02-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Helmer",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Helmer\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26100344D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB24/text/HB24",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-12-22",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB24F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1156606.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/HB24",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:23Z"
+  }
+}

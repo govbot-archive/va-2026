@@ -1,0 +1,133 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB1271",
+  "title": "Health insurance; pharmacy benefits managers; requirements and prohibited conduct.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Health insurance; pharmacy benefits managers; requirements  and prohibited conduct; retail pharmacy network access standards; enforcement; civil  penalty. Amends the definition of 'pharmacy benefits management'  to exclude certain activities and amends certain provisions related to  prohibited conduct by health carriers and pharmacy benefits managers (PBMs).  The bill prohibits a health carrier or PBM from denying a pharmacy the  opportunity to participate in a network at preferred status if the pharmacy is  willing to accept the same terms and conditions as other pharmacies that  receive preferred status. The bill prohibits a health carrier or PBM from  retroactively denying or reducing reimbursement for a covered service claim,  except in certain circumstances. The bill also prohibits health carriers and  PBMs from failing to make a payment due to a pharmacy or pharmacist upon  termination from a network and from charging a pharmacist or pharmacy a fee  related to participation in a PBM's network. Under the bill, no PBM shall  restrict a pharmacy from informing an individual of  any differential between the individual's out-of-pocket costs and the amount  the individual would pay to purchase the drug directly or through the  individual's health insurance coverage. The bill also requires PBMs to  establish and maintain an electronic claim inquiry processing system using  national standards to provide certain disclosures and to maintain records of  network development activities. The bill prohibits a PBM from including the name  of any pharmacy or hospital in any material issued by the  PBM unless it lists all pharmacies participating in the preferred and  nonpreferred pharmacy and health networks.  Under the bill, the Attorney General is authorized to issue civil  investigative demands regarding violations of the provisions of the bill and to  bring an action in circuit court to enjoin any violation of such provisions. If  the court finds that a person has willfully violated the provisions of the bill,  the Attorney General may assess a civil penalty of up to 5,000 per violation."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-hb1271"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26101229D",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Labor and Commerce",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Assigned HCL sub: Subcommittee #1",
+      "date": "2026-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Placed on Labor and Commerce Agenda",
+      "date": "2026-02-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends striking from the docket (9-Y 0-N)",
+      "date": "2026-02-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Left in Labor and Commerce",
+      "date": "2026-02-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "H. Otto Wachsmann, Jr.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"H. Otto Wachsmann, Jr.\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26101229D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HB1271/text/HB1271",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-14",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/HB1271",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:21Z"
+  }
+}

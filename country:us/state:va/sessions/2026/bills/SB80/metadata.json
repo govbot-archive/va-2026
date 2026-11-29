@@ -1,0 +1,148 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB80",
+  "title": "Virginia Fire Personnel and Equipment Grant Program; established, report.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Fire Personnel and  Equipment Grant Program established; report. Establishes the Virginia Fire Personnel and Equipment Grant Program (the Program) for the purpose of awarding grants to  localities to hire additional firefighters and to improve their firefighting  and emergency medical services. The bill specifies that the  Department of Fire Programs (the Department) shall  administer the Program and two types of grants shall be made from the Program. The  first shall provide grants to localities to increase the number of firefighters. Such  grants shall be made for up to three years and shall be used by localities for  programs to (i) hire new, additional full-time firefighters; (ii) convert  part-time or volunteer firefighters to full-time firefighters; or (iii) recruit  and retain volunteer firefighters. The second shall award grants to localities for improving firefighting and emergency medical  services, including by  acquiring firefighting and emergency medical services vehicles and equipment  and modifying facilities. For both grants, the bill  provides that funds shall not be used to supplant  any funds currently provided by the Commonwealth or by the locality and shall  be used to increase the total amount of funds available for the provision of  firefighting or emergency medical services.  The bill  requires the Department  to submit a report  annually, beginning November 1, 2027, to the Governor and the General Assembly containing a list of grants, the  amount of each approved grant, information on the performance assessment system  that the bill directs the Department to create, an evaluation of each grant  based on such system, and any other criteria deemed relevant by the Department."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb80"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26102575D",
+      "date": "2025-12-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on General Laws and Technology",
+      "date": "2025-12-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB80)",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Reported from General Laws and Technology and rereferred to Finance and Appropriations (15-Y 0-N)",
+      "date": "2026-02-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Rereferred to Finance and Appropriations",
+      "date": "2026-02-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Continued to next session in Finance and Appropriations (10-Y 5-N)",
+      "date": "2026-02-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Mulchi",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mulchi\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26102575D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB80/text/SB80",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-12-26",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB80F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1086429.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB80",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:23Z"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB646",
+  "title": "Fiscal impact statements and estimates; citizen impacts included.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Citizen impacts included in fiscal impact statements and  estimates. Requires any fiscal impact statement or other estimate of costs  prepared for a legislative bill by the Department of Planning and Budget, the  Department of Taxation, the Commission on Local Government, the Virginia  Criminal Sentencing Commission, the Virginia Retirement System, or any other  agency of the Commonwealth to include a clear and conspicuous estimate of any  potential citizen impacts attributable to such legislation,  and requires the Joint Legislative Audit and Review  Commission, at the request of any member of the General Assembly, to review a  piece of legislation and prepare a statement reflecting (i) the potential  fiscal impact of such legislation on the operations of state government and  (ii) any potential citizen impacts of such legislation.   The bill defines 'citizen impact'  as any increase in personal fiscal impacts on a majority of residents of the  Commonwealth estimated to result from the enactment of legislation before the  General Assembly, including any inflationary impacts and increases in any (a) taxes, (b) costs  associated with the use of electricity and fuel, (c)  insurance premiums paid by policyholders, and (d)  other generally applicable costs of legislation that will be borne by a  majority of Virginia residents."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb646"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26104890D",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Rules",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB646)",
+      "date": "2026-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in Rules (11-Y 3-N)",
+      "date": "2026-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:23Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Cifers",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Cifers\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26104890D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB646/text/SB646",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-14",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB646F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1103775.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB646",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:23Z"
+  }
+}

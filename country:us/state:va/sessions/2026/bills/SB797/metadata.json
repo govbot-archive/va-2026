@@ -1,0 +1,122 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB797",
+  "title": "Firearm purchase; requirements, penalties.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Firearm purchase requirements; penalties. Requires any  person selling a firearm to obtain verification from the Department of State  Police that the prospective purchaser is not prohibited under state or federal  law or a criminal history record check from possessing a firearm. The bill  requires any person purchasing a firearm from a firearms dealer to present a  valid firearm purchaser license issued by the Department of State Police that  allows the holder to purchase a firearm. The bill prohibits a firearms dealer  from selling, renting, trading, or transferring from his inventory any firearm  to any person until he has received such permit. The bill sets forth the  procedures to apply for the permit and prohibits the permitting of any person  who (i) is younger than 21 years of age; (ii) is prohibited from purchasing,  possessing, or transporting a firearm; (iii) within the two years prior to the  date of application, has been convicted of any offense against a person that is  an act of violence, force, or threat or a firearm-related offense that is  punished as a Class 1 misdemeanor; or (iv) within the two years prior to the  date of application, has not completed a firearms safety or training course or  class offered to the public by a law-enforcement agency, institution of higher  education, or private or public institution or organization or by a firearms  training school utilizing instructors certified or approved by the Department  of Criminal Justice Services and with a required curriculum, detailed in the  bill. The bill provides that such firearm purchaser license is valid for five  years from the date of issuance.  The bill details reasons for revocation of a firearm purchaser  license and provides that any person who fails to return a revoked firearm  purchaser license to the Superintendent of State Police within five days'  notice of revocation is guilty of a Class 1 misdemeanor. The bill also states  that any person who makes a materially false statement on the application form  for a permit is guilty of perjury. The bill provides that  the Department of State Police shall enter the name and description of a person issued a firearm purchaser license into the  Virginia Criminal Information Network and specifies that  such information will be withheld from public  disclosure but shall not be withheld from any law-enforcement agency or officer, or any authorized  agent of such agency or officer, acting in the  performance of his official duties. Finally, the  bill provides that the Department of State Police  shall keep and maintain a computerized database containing  certain enumerated information, which may be made available to  institutions of higher education and other research organizations or institutions in the Commonwealth upon request and sets out exceptions for to  whom its provisions should apply."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb797"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 26105646D",
+      "date": "2026-01-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee for Courts of Justice",
+      "date": "2026-01-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact statement From VCSC (1/23/2026 4:18 pm)",
+      "date": "2026-01-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Incorporated by Courts of Justice (SB643-Surovell)  (10-Y 0-N)",
+      "date": "2026-01-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Carroll Foy",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Carroll Foy\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 26105646D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB797/text/SB797",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-23",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB797F160",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1096169.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB797",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:24Z"
+  }
+}

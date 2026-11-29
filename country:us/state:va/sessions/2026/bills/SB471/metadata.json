@@ -1,0 +1,115 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB471",
+  "title": "Hunting dogs; releasing on state or local roadway, hunting, fishing, and trapping special license.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Releasing of hunting dogs; state or local roadway; hunting,  fishing, and trapping special license; penalty. Creates a Class 3  misdemeanor for the release of hunting dogs on or within 15 feet of the edge of  a roadway owned or maintained by the Department of Transportation or a locality  and provides that a second or subsequent offense is a Class 1 misdemeanor. The  bill allows a court to prohibit any person who released hunting dogs on or  within 15 feet of the edge of a roadway owned or maintained by the Department  or locality from hunting, trapping, or fishing in the Commonwealth for a period  of up to five years. The bill permits the stopping of a vehicle on a highway  for the retrieval of a companion animal from a highway or area adjacent to a  highway. The bill allows certain people such as a landowner and other people  associated with such landowner, stockholder, tenant, or guest of the landowner  in certain circumstances, to apply for a special license to hunt, fish, and  trap exclusively on a landowner's property in lieu of other hunting, fishing,  and trapping licenses required by state law."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb471"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26102612D",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Agriculture, Conservation and Natural Resources",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Assigned HACNR sub: Rural Affairs",
+      "date": "2026-01-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in Agriculture, Conservation and Natural Resources (10-Y 4-N)",
+      "date": "2026-02-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Marsden",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Marsden\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26102612D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB471/text/SB471",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-13",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB471",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:24Z"
+  }
+}

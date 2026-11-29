@@ -1,0 +1,101 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB193",
+  "title": "Unregulated pregnancy clinics; unauthorized practice of medicine, etc.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Unregulated pregnancy clinics; unauthorized practice of  medicine; unprofessional conduct of medical providers;  civil penalty. Requires unregulated pregnancy clinics, as defined by  the bill, to have a qualified medical provider who supervises and takes  responsibility for the provision of all medical care at such facility. The bill  provides that any such clinic is required to provide  to a client, upon request, the name and contact information for the qualified  medical provider who supervises medical care to such client. A clinic shall  notify the Board of Health, in accordance with rules  promulgated by the Board, of the name and contact information for its qualified  medical providers. Any person who violates the provisions of the bill is  subject to a civil penalty of up to $3,000 for a first violation and up to  $10,000 for a second or subsequent violation. The bill provides that  individuals licensed by the Board of Medicine or the Board of Nursing are  subject to disciplinary action for making or knowing of certain willful  representations of the care provided at such unregulated pregnancy clinics if  such representations are not true."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb193"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26102449D",
+      "date": "2026-01-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Health",
+      "date": "2026-01-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Stricken at request of Patron in Education and Health (14-Y 0-N)",
+      "date": "2026-01-22",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Williams Graves",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Williams Graves\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26102449D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB193/text/SB193",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-09",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB193",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:21Z"
+  }
+}

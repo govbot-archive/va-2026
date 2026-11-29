@@ -1,0 +1,133 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HJ35",
+  "title": "Medicaid; DMAS to collect data and information on estate recovery, report.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "joint resolution"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Department of Medical Assistance Services; collection of  data and information on Medicaid estate recovery; report. Requests the  Department of Medical Assistance Services (DMAS) to  collect data and information on Medicaid estate recovery in the Commonwealth.  DMAS is requested to collect data and information on (i) whether the Commonwealth adjusts or recovers for  long-term services and supports and related services  provided through Medicaid beyond the federally required minimum and, if so, what percentage of the overall amount recovered  by the Commonwealth is for such services; (ii)  whether additional assets beyond a Medicaid enrollee's  probate estate are recovered by the Commonwealth and, if so, what percentage of the overall amount recovered  by the Commonwealth is from assets beyond such enrollees' probate estates; (iii) whether homes of  modest value are excluded from Medicaid estate  recovery and, if so, how DMAS defines 'home of  modest value'; (iv) the cost-effectiveness threshold followed by DMAS for  pursuing Medicaid estate recovery; and (v) the  criteria used to evaluate undue hardship waiver applications. DMAS is requested  to also collect race and demographic data for each  of the most recent five years on (a) the total number of collections, (b) the  number of undue hardship waiver applications submitted, and  (c) the number of undue hardship waiver applications that  were approved or otherwise successful. The bill  requires DMAS to submit an executive summary and  such data and information to the members of the House Committee on  Health and Human Services and the Senate Committee on Rehabilitation and Social  Services no later than the first day of the 2027 Regular Session of the General  Assembly."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-hj35"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26104595D",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Rules",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Assigned HRUL sub: Studies Subcommittee",
+      "date": "2026-01-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Placed on Rules Agenda",
+      "date": "2026-01-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends laying on the table (5-Y 0-N)",
+      "date": "2026-01-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Left in Rules",
+      "date": "2026-02-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Price",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Price\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26104595D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/HJ35/text/HJ35",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-13",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/HJ35",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:21Z"
+  }
+}

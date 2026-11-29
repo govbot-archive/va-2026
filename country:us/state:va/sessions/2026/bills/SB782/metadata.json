@@ -1,0 +1,143 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB782",
+  "title": "Corporations; limited liability decentralized autonomous organizations (LLDs).",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Corporations; limited liability decentralized autonomous organizations (LLDs). Creates the Limited Liability Decentralized Autonomous Organization (LLD) Act, which establishes requirements for an LLD, defined as a distinct legal entity that operates through decentralized governance using blockchain technology and smart contracts that execute decentralized decision-making mechanisms. The bill permits the formation of an LLD by filing articles of formation with the State Corporation Commission (the Commission), and, if certain requirements are met, the Commission may issue a certificate of formation. The bill includes requirements for amending an LLD's articles of formation and also includes requirements for LLD bylaws, operating agreements, underlying smart contracts, and participant interests and management of the LLD. Under the bill, an LLD and its participants have limited liability for debts, obligations, and liabilities of the LLD. The bill also includes provisions related to recordkeeping, transferring interests, withdrawal of participants, and dissolution of the LLD. The bill directs the Commission to adopt emergency regulations to implement certain provisions of the bill. Except for the emergency rulemaking, the provisions of the bill have a delayed effective date of January 1, 2027."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb782"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 26102324D",
+      "date": "2026-01-22",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Commerce and Labor",
+      "date": "2026-01-22",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from State Corporation Commission (SB782)",
+      "date": "2026-02-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Senate committee amendments offered",
+      "date": "2026-02-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    },
+    {
+      "description": "Continued to next session in Commerce and Labor (15-Y 0-N)",
+      "date": "2026-02-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Salim",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Salim\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 26102324D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB782/text/SB782",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-22",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Amendment: SB782ASC1",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB782/text/SB782ASC1",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Impact Statement: SB782F171",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1105421.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB782",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:21Z"
+  }
+}

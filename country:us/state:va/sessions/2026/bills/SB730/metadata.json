@@ -1,0 +1,122 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB730",
+  "title": "Sales & use tax on taxable services & digital personal property; taxes levied in certain districts.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Sales and use tax on taxable services  and digital personal property; taxes levied in certain transportation  districts; funding for transportation. Decreases the retail sales and use  tax from 4.3 percent to four percent and expands such tax to taxable services,  defined in the bill, and digital personal property, also defined in the bill,  beginning on January 1, 2027.  Additionally, the bill imposes (i) an additional retail sales  and use tax in any county or city that is a member of the Northern Virginia  Transportation Commission at the rate of 0.385 percent; any county or city that  is embraced by the Northern Virginia Transportation Authority but that is not a  member of the Northern Virginia Transportation Commission at the rate of 0.615  percent; and any county or city that is a member of the Potomac and  Rappahannock Transportation Commission at the rate of 0.2 percent; (ii) a  retail delivery fee in the amount of 20 cents upon  each retail delivery, defined in the bill, made in any county or city located  within the Northern Virginia Transportation District  or the Potomac and Rappahannock Transportation  Commission; and (iii) a regional highway use fee on all vehicles in the  Commonwealth that are subject to the existing highway use fee."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb730"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 26105401D",
+      "date": "2026-01-15",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Finance and Appropriations",
+      "date": "2026-01-15",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact statement From TAX (2/3/2026 9:08 pm)",
+      "date": "2026-02-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Continued to next session in Finance and Appropriations (15-Y 0-N)",
+      "date": "2026-02-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Surovell",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Surovell\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 26105401D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB730/text/SB730",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-15",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB730F161",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1115647.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB730",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:24Z"
+  }
+}

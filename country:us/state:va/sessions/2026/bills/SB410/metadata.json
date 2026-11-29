@@ -1,0 +1,135 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB410",
+  "title": "Pharmacy benefits managers; various requirements, report.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Pharmacy benefits managers; various requirements; report. Prohibits  a pharmacy benefits manager from (i) reimbursing a pharmacy in an amount less  than the national average drug acquisition cost for the prescription drug or pharmacy  service at the time the drug is administered or dispensed, plus a professional  dispensing fee; (ii) basing pharmacy reimbursement for prescription drugs on  patient outcomes, scores, or metrics; (iii) imposing a point-of-sale or  retroactive fee on a pharmacy, pharmacist, or covered individual; (iv) receiving deductibles or copayments; (v) redirecting any prescription drug claims submitted by  a pharmacy to any third-party discount card program, cash discount program, or  any other non-insurance adjudication platform; (vi)  using policy agreements incorporation into a pharmacy agreement, to materially  change, alter, or modify the pharmacy agreement, reimbursement rates, payment  terms, or other financial obligations; (vii)  prohibiting a pharmacy from providing an individual certain information; (viii) charging a pharmacy a fee  related to participation in a pharmacy network; (ix) requiring multiple specialty pharmacy accreditations as a  prerequisite for participation in a pharmacy network that dispenses specialty  drugs; or (x) deriving  any revenue from a pharmacist, pharmacy, or covered individual in connection  with performing pharmacy benefits management services. The bill requires a  pharmacy benefits manager to calculate a covered individual's out-of-pocket  cost for a covered prescription drug based on the net price of the prescription  drug after taking into account all retained rebates associated with the  prescription drug. The bill adds certain information to be included in a report  that pharmacy benefit managers are currently required to submit and requires  such report to be filed quarterly rather than annually. The bill also requires  the Commissioner of Insurance to annually prepare and submit a report to the  Governor and the General Assembly based on the information submitted by  pharmacy benefits managers.  Additionally, the bill prohibits a  carrier or its pharmacy benefits manager from imposing any payment or condition  relating to the purchase of pharmaceutical benefits from any pharmacy that is  more costly or more restrictive than that which would be imposed upon such  person if the same pharmaceutical services were purchased from a mail order  pharmacy provider."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb410"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26102742D",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Health",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Rereferred from Education and Health to Commerce and Labor (14-Y 0-N)",
+      "date": "2026-01-22",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Rereferred to Commerce and Labor",
+      "date": "2026-01-22",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Senate committee offered",
+      "date": "2026-01-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    },
+    {
+      "description": "Incorporated by Commerce and Labor (SB669-Rouse)  (15-Y 0-N)",
+      "date": "2026-01-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:25Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Peake",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Peake\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26102742D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB410/text/SB410",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-13",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB410",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:25Z"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB697",
+  "title": "Retail Sales and Use Tax; dealer discount.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Sales and use tax; dealer discount. Provides that the state retail sales and use tax dealer discount  percentages allowed from the first three percent of such  tax imposed shall be (i) eight percent for monthly taxable sales between $0 and  $30,000; (ii) four percent for monthly taxable sales  between $30,001 and $62,500;  (iii) 1.2 percent for monthly taxable sales between  $62,501 and $208,000; and (iv) 0.8 percent for  monthly taxable sales of $208,001 and above.   Under current statutory law, such  dealer discount percentages are (a) four percent for monthly taxable sales between  $0 and $62,500; (b) three  percent for monthly taxable sales between $62,501 and $208,000;  and (c) two percent for  monthly taxable sales of $208,001 and above. However, superseding budgetary provisions (1) limit such dealer discount percentages to (A) 1.6 percent for monthly taxable sales between  $0 and $62,500; (B) 1.2  percent for monthly taxable sales between $62,501 to $208,000; and (C)  0.8 percent for monthly taxable sales of $208,001 and above and (2) suspend  the discount entirely for dealers subject to the electronic funds transfer  requirement in relevant law."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb697"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26100518D",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Finance and Appropriations",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact statement From TAX (1/26/2026 11:29 pm)",
+      "date": "2026-01-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in Finance and Appropriations (10-Y 4-N)",
+      "date": "2026-01-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:22Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Mulchi",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mulchi\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26100518D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB697/text/SB697",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-14",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB697F161",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1097215.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB697",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:22Z"
+  }
+}

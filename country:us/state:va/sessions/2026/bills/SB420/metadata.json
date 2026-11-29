@@ -1,0 +1,125 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB420",
+  "title": "Extreme Weather Taxpayer Protection Program and Fund; established.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Extreme Weather Taxpayer Protection Program and Fund established.  Establishes the Extreme Weather Taxpayer Protection Program  and Fund, administered by the Department of Conservation and Recreation,  for the purpose of holding parties responsible for covered greenhouse gas  emissions between the covered period of January 1, 1995,  and December 31, 2025, for the  parties' share of the Commonwealth's costs due to climate change. The  bill defines responsible parties as fossil fuel extractors or crude oil  refiners causing emissions of one billion metric  tons or more of covered greenhouse gases during the covered period. Under the  bill, responsible parties are strictly liable for cost recovery payments to the  Commonwealth. The bill requires the State Treasurer to conduct an assessment of  the costs to the Commonwealth and its residents of the emissions of covered  greenhouse gases during the covered period. The bill establishes the Extreme  Weather Relief Fund into which the cost recovery payments from responsible  entities are deposited and used to pay for extreme weather relief projects, as defined in the bill."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2026-sb420"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-14-2026 26100771D",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Agriculture, Conservation and Natural Resources",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB420)",
+      "date": "2026-01-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    },
+    {
+      "description": "Failed to report (defeated) in Agriculture, Conservation and Natural Resources (6-Y 8-N)",
+      "date": "2026-02-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:24Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Boysko",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Boysko\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-14-2026 26100771D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20261/SB420/text/SB420",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-01-13",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB420F122",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1100121.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20261/SB420",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:24Z"
+  }
+}
