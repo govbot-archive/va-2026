@@ -20,7 +20,7 @@ commits until the repo is locked read-only.
 ## Known gaps
 - No bill text: every bill version links to lis.virginia.gov's bill-details page, which holds no text, so there was nothing to extract. Getting the text from Virginia's own text pages is later work, as a correction.
 - 399 of the 11,228 roll-call votes in OpenStates' bulk export don't match a vote here. Most likely the scraper difference seen in VA 2025 (the export comes from OpenStates' newer `bills` scraper, this repo from `csv_bills`), but they have not been reviewed one by one yet.
-- 12 roll-call votes are missing: Govbot's formatter dropped each as a copy of another vote with the same bill, day, motion, chamber and counts, though each is a separately numbered roll call (as in VA 2025, where HB 1595 has Senate roll calls SV801 and SV804, both 39-0 on 2025-02-20). A fix to the formatter is in review; once it is merged they can be added as a correction.
+- 12 roll-call votes are missing: Govbot's formatter dropped each as a copy of another vote with the same bill, day, motion, chamber and counts, though each is a separately numbered roll call (as in VA 2025, where HB 1595 has Senate roll calls SV801 and SV804, both 39-0 on 2025-02-20). A fix to the formatter is planned; once it is in, they can be added as a correction.
 
 ## Layout
 `country:us/state:va/sessions/2026/bills/{bill id}/`
